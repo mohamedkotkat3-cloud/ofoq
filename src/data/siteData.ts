@@ -262,7 +262,7 @@ export const PACKAGES: PackageTier[] = [
       en: 'Most popular for multi-chair clinics scaling high-value treatments.',
       ar: 'الأنسب للعيادات متعددة الكراسي التي تهدف لتنمية الحالات الأعلى قيمة.',
     },
-    price: { en: '$250', ar: '$250' },
+    price: { en: '$300', ar: '$300' },
     period: { en: '/ month', ar: '/ شهرياً' },
     highlighted: true,
     badge: { en: 'Most Popular', ar: 'الأكثر اختياراً' },
