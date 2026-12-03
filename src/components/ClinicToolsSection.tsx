@@ -219,9 +219,9 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
                   </div>
                   <input
                     type="range"
-                    min={150}
+                    min={50}
                     max={3500}
-                    step={50}
+                    step={10}
                     value={caseValue}
                     onChange={(e) => setCaseValue(Number(e.target.value))}
                     className="w-full cursor-pointer"
