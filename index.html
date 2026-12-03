@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OFOQ — Dental Marketing & Clinic Growth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --chocolate: #42291F;
+      --chocolate-deep: #2E1B14;
+      --beige: #EDE1D1;
+      --caramel: #B88A60;
+      --ivory: #F8F3EC;
+      --muted: #6B5347;
+      --border: rgba(184, 138, 96, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--ivory);
+      color: var(--chocolate);
+      font-family: 'Plus Jakarta Sans', 'Cairo', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+    }
+    [dir="rtl"] body {
+      font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    .font-display {
+      font-family: 'Cormorant Garamond', 'Cairo', Georgia, serif;
+    }
+    [dir="rtl"] .font-display {
+      font-family: 'Cairo', Georgia, serif;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    input, select { font-family: inherit; }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(248, 243, 236, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-img-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--beige);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .brand-fallback {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--chocolate);
+      color: var(--ivory);
+      border: 1px solid var(--caramel);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+    }
+    .brand-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--chocolate);
+      line-height: 1.1;
+    }
+    .brand-sub {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: rgba(66, 41, 31, 0.85);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--caramel); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+    .btn-primary {
+      background: var(--chocolate);
+      color: var(--ivory);
+    }
+    .btn-primary:hover { background: var(--chocolate-deep); }
+    .btn-secondary {
+      background: var(--beige);
+      color: var(--chocolate);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { background: #e3d3be; }
+
+    .mobile-toggle {
+      display: none;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--beige);
+      color: var(--chocolate);
+      font-weight: 700;
+    }
+    .mobile-menu {
+      display: none;
+      padding: 12px 20px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--ivory);
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .mobile-menu a:hover { background: var(--beige); }
+
+    /* Sections */
+    section { padding: 72px 0; }
+    .section-alt {
+      background: rgba(237, 225, 209, 0.45);
+      border-top: 1px solid rgba(184, 138, 96, 0.22);
+      border-bottom: 1px solid rgba(184, 138, 96, 0.22);
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--caramel);
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 700;
+      line-height: 1.18;
+      margin-bottom: 12px;
+    }
+    .section-desc {
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 640px;
+    }
+
+    /* Hero */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--beige);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--caramel);
+    }
+    .hero h1 {
+      font-size: clamp(34px, 5vw, 56px);
+      line-height: 1.12;
+      margin-bottom: 18px;
+    }
+    .hero p {
+      font-size: 16px;
+      color: var(--muted);
+      margin-bottom: 26px;
+      max-width: 600px;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .hero-badges {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .hero-badge {
+      background: rgba(237, 225, 209, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .hero-card {
+      background: var(--beige);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+    }
+    .pillar {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: var(--ivory);
+      border: 1px solid rgba(184, 138, 96, 0.25);
+      border-radius: 14px;
+      padding: 14px;
+      margin-top: 12px;
+    }
+    .pillar-num {
+      background: var(--chocolate);
+      color: var(--ivory);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+
+    /* Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 32px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 28px;
+    }
+    .card {
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+    }
+    .card h3 { font-size: 18px; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    .card ul {
+      list-style: none;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(184, 138, 96, 0.2);
+    }
+    .card ul li {
+      font-size: 13px;
+      margin-bottom: 6px;
+      display: flex;
+      gap: 8px;
+    }
+    .card ul li::before {
+      content: "✓";
+      color: var(--caramel);
+      font-weight: 700;
+    }
+
+    /* Tools */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 28px 0 24px;
+    }
+    .tab-btn {
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--beige);
+      color: var(--chocolate);
+      border: 1px solid var(--border);
+    }
+    .tab-btn.active {
+      background: var(--chocolate);
+      color: var(--ivory);
+      border-color: var(--chocolate);
+    }
+    .tool-panel {
+      background: rgba(237, 225, 209, 0.7);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+    }
+    .tool-pane { display: none; }
+    .tool-pane.active { display: block; }
+
+    .range-row { margin-bottom: 18px; }
+    .range-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--chocolate);
+    }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .stat-box {
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      text-align: center;
+    }
+    .stat-val {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--chocolate);
+    }
+    .stat-lbl {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Packages */
+    .pkg-featured {
+      background: var(--chocolate);
+      color: var(--ivory);
+      border-color: var(--caramel);
+    }
+    .pkg-featured p, .pkg-featured .pkg-note { color: rgba(237, 225, 209, 0.85); }
+    .pkg-price {
+      font-size: 36px;
+      font-weight: 700;
+      margin: 14px 0;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(184, 138, 96, 0.3);
+    }
+    .pkg-note {
+      font-size: 11px;
+      text-align: center;
+      margin-top: 10px;
+      color: var(--muted);
+    }
+
+    /* Forms & FAQ */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.9fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .form-box {
+      background: var(--beige);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+    }
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    label.field-lbl {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .input {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--ivory);
+      color: var(--chocolate);
+      font-size: 14px;
+    }
+    .faq-item {
+      background: rgba(237, 225, 209, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      text-align: start;
+      padding: 15px 18px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--chocolate);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .faq-a {
+      display: none;
+      padding: 0 18px 16px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* Footer */
+    footer {
+      background: var(--chocolate);
+      color: var(--ivory);
+      padding: 48px 0 28px;
+      border-top: 1px solid var(--border);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(184, 138, 96, 0.25);
+    }
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: rgba(237, 225, 209, 0.75);
+    }
+
+    @media (max-width: 960px) {
+      .nav-links, .nav-actions .btn-primary { display: none; }
+      .mobile-toggle { display: inline-block; }
+      .hero-grid, .grid-3, .grid-2, .form-grid, .footer-grid { grid-template-columns: 1fr; }
+      .hero-badges { grid-template-columns: 1fr; }
+      .field-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <div class="brand-img-box">
+          <img src="logo.jpg" alt="Dentiva Growth Logo" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='flex';" />
+        </div>
+        <div class="brand-fallback">OF</div>
+        <div>
+          <div class="brand-name font-display" data-i18n="brandName">OFOQ</div>
+          <div class="brand-sub" data-i18n="brandTag">Dental Marketing & Clinic Growth</div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#tools" data-i18n="navTools">Free Tools</a>
+        <a href="#cases" data-i18n="navCases">Case Studies</a>
+        <a href="#packages" data-i18n="navPackages">Packages</a>
+        <a href="#journal" data-i18n="navJournal">Guides</a>
+        <a href="#booking" data-i18n="navBooking">Book Audit</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-secondary" id="langToggle">العربية</button>
+        <a href="#booking" class="btn btn-primary" data-i18n="navCta">Free Clinic Audit</a>
+        <button type="button" class="mobile-toggle" id="mobileToggle">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#tools" data-i18n="navTools">Free Tools</a>
+      <a href="#cases" data-i18n="navCases">Case Studies</a>
+      <a href="#packages" data-i18n="navPackages">Packages</a>
+      <a href="#journal" data-i18n="navJournal">Guides</a>
+      <a href="#booking" data-i18n="navBooking">Book Audit</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="pill">
+          <span class="pill-dot"></span>
+          <span data-i18n="heroPill">Dental Marketing & Patient Flow Architecture</span>
+        </div>
+        <h1 class="font-display" data-i18n="heroTitle">Turn Patient Inquiries Into Calm, Predictable Chair-Time.</h1>
+        <p data-i18n="heroDesc">We help dental clinics attract high-trust patients, eliminate WhatsApp price-question drop-offs, reduce no-shows, and scale high-value treatments systematically.</p>
+        <div class="hero-ctas">
+          <a href="#booking" class="btn btn-primary" data-i18n="heroCta1">Book a Free Clinic Marketing Audit →</a>
+          <a href="#tools" class="btn btn-secondary" data-i18n="heroCta2">Try Free Clinic Tools</a>
+        </div>
+        <div class="hero-badges">
+          <div class="hero-badge" data-i18n="badge1">✓ 100% Medical-Ethics Compliant</div>
+          <div class="hero-badge" data-i18n="badge2">✓ Built for Chair-Time, Not Likes</div>
+          <div class="hero-badge" data-i18n="badge3">✓ WhatsApp Conversion Included</div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h2 class="font-display" style="font-size:24px; margin-bottom:6px;" data-i18n="pillarTitle">The 3-Pillar Clinic Growth System</h2>
+        <div class="pillar">
+          <span class="pillar-num">01</span>
+          <div>
+            <strong data-i18n="p1Title">Attract High-Intent Patients</strong>
+            <div style="font-size:12px; color:var(--muted);" data-i18n="p1Desc">Google Maps, Search Ads & doctor-led Reels.</div>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-num">02</span>
+          <div>
+            <strong data-i18n="p2Title">Convert WhatsApp & Calls</strong>
+            <div style="font-size:12px; color:var(--muted);" data-i18n="p2Desc">Trust-first price scripts & 24h/2h reminders.</div>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-num">03</span>
+          <div>
+            <strong data-i18n="p3Title">Retain & Reactivate</strong>
+            <div style="font-size:12px; color:var(--muted);" data-i18n="p3Desc">6-month hygiene recall & treatment follow-up.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section-alt">
+    <div class="container">
+      <span class="eyebrow" data-i18n="srvEyebrow">Comprehensive Clinic Growth</span>
+      <h2 class="section-title font-display" data-i18n="srvTitle">Everything Your Dental Practice Needs to Attract & Convert</h2>
+      <p class="section-desc" data-i18n="srvDesc">From first Google search to confirmed chair-time and 6-month recall—designed specifically for dental clinics.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3 data-i18n="s1Title">Clinic Marketing Audit & Patient Journey</h3>
+          <p data-i18n="s1Desc">Full diagnostic of your website, Google Maps, ad accounts, and reception response speed.</p>
+          <ul>
+            <li data-i18n="s1L1">11-point funnel leak report</li>
+            <li data-i18n="s1L2">Local competitor benchmark</li>
+            <li data-i18n="s1L3">90-day priority roadmap</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-i18n="s2Title">WhatsApp Booking & No-Show System</h3>
+          <p data-i18n="s2Desc">Turn "How much is it?" messages into confirmed chair-time with empathetic scripts & reminders.</p>
+          <ul>
+            <li data-i18n="s2L1">Price-objection & reassurance scripts</li>
+            <li data-i18n="s2L2">24h & 2h reminder automation</li>
+            <li data-i18n="s2L3">No-show recovery follow-ups</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-i18n="s3Title">Google Business Profile & Reviews</h3>
+          <p data-i18n="s3Desc">Rank in the top 3 local map pack for implants, veneers, and orthodontics.</p>
+          <ul>
+            <li data-i18n="s3L1">Category & keyword optimization</li>
+            <li data-i18n="s3L2">Post-visit QR & WhatsApp review flow</li>
+            <li data-i18n="s3L3">Compliant review-reply templates</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-i18n="s4Title">High-Converting Clinic Website</h3>
+          <p data-i18n="s4Desc">Calm, mobile-first clinic websites designed around patient trust and frictionless booking.</p>
+          <ul>
+            <li data-i18n="s4L1">Treatment-specific landing pages</li>
+            <li data-i18n="s4L2">Mobile-first appointment flow</li>
+            <li data-i18n="s4L3">Bilingual RTL/LTR readiness</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-i18n="s5Title">Targeted Meta & Google Search Ads</h3>
+          <p data-i18n="s5Desc">Attract high-intent patients—not bargain hunters—using compliant dental ad creative.</p>
+          <ul>
+            <li data-i18n="s5L1">Google Search high-intent campaigns</li>
+            <li data-i18n="s5L2">Instagram & Facebook WhatsApp ads</li>
+            <li data-i18n="s5L3">Weekly cost-per-booking optimization</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-i18n="s6Title">Patient Flow & Internal Conversion</h3>
+          <p data-i18n="s6Desc">Align reception, treatment coordinators, and 6-month recall so first visits become lifelong patients.</p>
+          <ul>
+            <li data-i18n="s6L1">Reception call & inquiry scoring</li>
+            <li data-i18n="s6L2">6-month hygiene & recall automation</li>
+            <li data-i18n="s6L3">Treatment acceptance follow-up</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Tools -->
+  <section id="tools">
+    <div class="container">
+      <div style="text-align:center;">
+        <span class="eyebrow" data-i18n="toolsEyebrow">Interactive Clinic Toolkit</span>
+        <h2 class="section-title font-display" data-i18n="toolsTitle">Free Dental Growth Tools</h2>
+      </div>
+
+      <div class="tabs">
+        <button type="button" class="tab-btn active" data-tab="estimator" data-i18n="tab1">ROI & Booking Estimator</button>
+        <button type="button" class="tab-btn" data-tab="whatsapp" data-i18n="tab2">WhatsApp Reply Generator</button>
+        <button type="button" class="tab-btn" data-tab="checklist" data-i18n="tab3">11-Point Clinic Check</button>
+        <button type="button" class="tab-btn" data-tab="persona" data-i18n="tab4">Patient Persona Builder</button>
+      </div>
+
+      <div class="tool-panel">
+        <!-- Tool 1 -->
+        <div class="tool-pane active" id="pane-estimator">
+          <div class="grid-2" style="margin-top:0; align-items:center;">
+            <div>
+              <div class="range-row">
+                <div class="range-head">
+                  <span data-i18n="estBudgetLbl">Monthly Ad Budget</span>
+                  <span id="estBudgetVal" style="color:var(--caramel);">$1,500</span>
+                </div>
+                <input type="range" id="estBudget" min="500" max="10000" step="100" value="1500" />
+              </div>
+              <div class="range-row">
+                <div class="range-head">
+                  <span data-i18n="estCaseLbl">Average Case Value</span>
+                  <span id="estCaseVal" style="color:var(--caramel);">$650</span>
+                </div>
+                <input type="range" id="estCase" min="150" max="3500" step="50" value="650" />
+              </div>
+              <div class="range-row">
+                <div class="range-head">
+                  <span data-i18n="estRateLbl">Inquiry-to-Booking Rate</span>
+                  <span id="estRateVal" style="color:var(--caramel);">35%</span>
+                </div>
+                <input type="range" id="estRate" min="10" max="70" step="5" value="35" />
+              </div>
+            </div>
+
+            <div class="stat-grid">
+              <div class="stat-box">
+                <div class="stat-val" id="outInquiries">83</div>
+                <div class="stat-lbl" data-i18n="outInqLbl">Est. Inquiries</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-val" id="outBooked">29</div>
+                <div class="stat-lbl" data-i18n="outBookLbl">Booked Patients</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-val" id="outCpb">$52</div>
+                <div class="stat-lbl" data-i18n="outCpbLbl">Cost / Booking</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-val" id="outRev">$18,850</div>
+                <div class="stat-lbl" data-i18n="outRevLbl">Projected Return</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 2 -->
+        <div class="tool-pane" id="pane-whatsapp">
+          <div style="max-width:720px; margin:0 auto;">
+            <label class="field-lbl" data-i18n="waSelectLbl">Select Patient Scenario</label>
+            <select id="waScenario" class="input" style="margin-bottom:14px;">
+              <option value="price">"How much is a checkup / implant / filling?"</option>
+              <option value="expensive">"That sounds too expensive"</option>
+              <option value="confirm">Booking Confirmation</option>
+              <option value="reminder">24h Appointment Reminder</option>
+            </select>
+            <div class="card">
+              <p id="waOutput" style="color:var(--chocolate); margin-bottom:14px;"></p>
+              <button type="button" id="waCopyBtn" class="btn btn-primary" data-i18n="waCopy">Copy Reply</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 3 -->
+        <div class="tool-pane" id="pane-checklist">
+          <div class="card" style="margin-bottom:16px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+            <div>
+              <div class="eyebrow" style="margin:0;" data-i18n="chkScoreLbl">Clinic Readiness Score</div>
+              <div id="chkScore" style="font-size:28px; font-weight:700;">3 / 11</div>
+            </div>
+            <p id="chkAdvice" style="max-width:460px;"></p>
+          </div>
+          <div class="grid-2" id="chkList" style="margin-top:0;"></div>
+        </div>
+
+        <!-- Tool 4 -->
+        <div class="tool-pane" id="pane-persona">
+          <div class="grid-2" style="margin-top:0; align-items:start;">
+            <div>
+              <label class="field-lbl" data-i18n="perTreatLbl">Treatment Focus</label>
+              <select id="perTreatment" class="input" style="margin-bottom:14px;">
+                <option value="implants">Dental Implants</option>
+                <option value="ortho">Clear Aligners</option>
+                <option value="veneers">Natural Veneers</option>
+              </select>
+              <label class="field-lbl" data-i18n="perProfLbl">Patient Profile</label>
+              <select id="perProfile" class="input">
+                <option value="busy">Busy Professional</option>
+                <option value="anxious">Dental-Anxious Patient</option>
+              </select>
+            </div>
+            <div class="card" id="personaOutput"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Studies -->
+  <section id="cases" class="section-alt">
+    <div class="container">
+      <span class="eyebrow" data-i18n="caseEyebrow">Proven Clinic Outcomes</span>
+      <h2 class="section-title font-display" data-i18n="caseTitle">Case Studies & Portfolio</h2>
+
+      <div class="grid-2">
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+            <div>
+              <h3 data-i18n="c1Name">Noor Dental Studio</h3>
+              <div style="font-size:12px; color:var(--muted);" data-i18n="c1Loc">Dubai, UAE</div>
+            </div>
+            <div style="font-size:28px; font-weight:700; color:var(--caramel);">+64%</div>
+          </div>
+          <p data-i18n="c1Desc">Implemented value-first WhatsApp price-objection scripts & 24h reminders. Show-up rate rose from 58% to 86% and implant bookings grew 64% in 90 days.</p>
+        </div>
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+            <div>
+              <h3 data-i18n="c2Name">Al-Bayan Implant & Ortho</h3>
+              <div style="font-size:12px; color:var(--muted);" data-i18n="c2Loc">Riyadh, KSA</div>
+            </div>
+            <div style="font-size:28px; font-weight:700; color:var(--caramel);">3.8x ROAS</div>
+          </div>
+          <p data-i18n="c2Desc">Rebuilt Google Search campaigns around high-intent treatments paired with doctor-led Reels. Cost per qualified patient dropped by 41%.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section id="packages">
+    <div class="container">
+      <div style="text-align:center;">
+        <span class="eyebrow" data-i18n="pkgEyebrow">Transparent Growth Tiers</span>
+        <h2 class="section-title font-display" data-i18n="pkgTitle">Packages & Clinic Systems</h2>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3 data-i18n="pk1Name">Starter / Launch</h3>
+          <p data-i18n="pk1Sub">For single-chair clinics building local trust & steady inquiries.</p>
+          <div class="pkg-price">$1,200 <span style="font-size:13px; font-weight:400;">/mo</span></div>
+          <ul>
+            <li data-i18n="pk1F1">Google Business Profile & Reviews</li>
+            <li data-i18n="pk1F2">WhatsApp Price & Reminder Scripts</li>
+            <li data-i18n="pk1F3">1 Core Paid Campaign (Meta or Google)</li>
+          </ul>
+          <a href="#booking" class="btn btn-primary" style="width:100%; margin-top:18px;" data-i18n="pkBtn">Request Tier</a>
+          <div class="pkg-note" data-i18n="pkNote">Direct ad spend billed separately.</div>
+        </div>
+
+        <div class="card pkg-featured">
+          <h3 data-i18n="pk2Name">Growth & Conversion</h3>
+          <p data-i18n="pk2Sub">Most popular for multi-chair clinics scaling high-value treatments.</p>
+          <div class="pkg-price">$2,400 <span style="font-size:13px; font-weight:400;">/mo</span></div>
+          <ul>
+            <li data-i18n="pk2F1">High-Converting Landing Pages</li>
+            <li data-i18n="pk2F2">Dual-Channel Ads (Google + Meta)</li>
+            <li data-i18n="pk2F3">Full No-Show & Recall Automation</li>
+            <li data-i18n="pk2F4">8 Doctor-Led Reel Scripts / month</li>
+          </ul>
+          <a href="#booking" class="btn" style="width:100%; margin-top:18px; background:var(--caramel); color:var(--ivory);" data-i18n="pkBtn">Request Tier</a>
+          <div class="pkg-note" data-i18n="pkNote">Direct ad spend billed separately.</div>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="pk3Name">Full Clinic Scale</h3>
+          <p data-i18n="pk3Sub">For dental groups & flagship centers needing end-to-end growth.</p>
+          <div class="pkg-price" data-i18n="pk3Price">Custom</div>
+          <ul>
+            <li data-i18n="pk3F1">Full Bilingual Website & Multi-Branch</li>
+            <li data-i18n="pk3F2">Omnichannel Ads & Dental Tourism</li>
+            <li data-i18n="pk3F3">Dedicated Growth Strategist</li>
+          </ul>
+          <a href="#booking" class="btn btn-primary" style="width:100%; margin-top:18px;" data-i18n="pkBtn">Request Tier</a>
+          <div class="pkg-note" data-i18n="pkNote3">Book a free audit for a custom quote.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section id="journal" class="section-alt">
+    <div class="container">
+      <span class="eyebrow" data-i18n="jrnEyebrow">Clinic Growth Playbook</span>
+      <h2 class="section-title font-display" data-i18n="jrnTitle">Educational Guides & Patient Flow</h2>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="eyebrow" data-i18n="j1Tag">Patient Flow</span>
+          <h3 data-i18n="j1Title">Why Dental Ads Fail Without a Reception System</h3>
+          <p data-i18n="j1Desc">Most clinics don’t have a traffic problem—they have a conversion leak between the first WhatsApp message and the dental chair.</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow" data-i18n="j2Tag">Local SEO</span>
+          <h3 data-i18n="j2Title">Google Maps Dominance for Dental Clinics</h3>
+          <p data-i18n="j2Desc">How to structure your Google Business Profile, treatment categories, and review velocity to outrank larger chains.</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow" data-i18n="j3Tag">Recall</span>
+          <h3 data-i18n="j3Title">Reactivating Past Patients for Hygiene & Checkups</h3>
+          <p data-i18n="j3Desc">Acquiring a new patient costs 5x more than reactivating an existing one who already trusts your doctors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking & FAQ -->
+  <section id="booking">
+    <div class="container form-grid">
+      <div class="form-box">
+        <span class="eyebrow" data-i18n="bkEyebrow">Free 1-on-1 Consultation</span>
+        <h2 class="section-title font-display" style="font-size:30px;" data-i18n="bkTitle">Book Your Free Clinic Marketing Audit</h2>
+        <form id="auditForm">
+          <div class="field-row">
+            <div>
+              <label class="field-lbl" data-i18n="fName">Your Name *</label>
+              <input type="text" id="inpName" class="input" required placeholder="Dr. Sarah Ahmed" />
+            </div>
+            <div>
+              <label class="field-lbl" data-i18n="fClinic">Clinic Name *</label>
+              <input type="text" id="inpClinic" class="input" required placeholder="Noor Dental Studio" />
+            </div>
+          </div>
+          <div class="field-row">
+            <div>
+              <label class="field-lbl" data-i18n="fCity">City / Region</label>
+              <input type="text" id="inpCity" class="input" placeholder="Dubai, Riyadh..." />
+            </div>
+            <div>
+              <label class="field-lbl" data-i18n="fPhone">WhatsApp / Phone *</label>
+              <input type="tel" id="inpPhone" class="input" required placeholder="+971 50 000 0000" />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" data-i18n="fSubmit">Request Free Clinic Audit</button>
+        </form>
+        <div id="auditSuccess" style="display:none; padding:24px; background:var(--ivory); border-radius:16px; border:1px solid var(--border); text-align:center;">
+          <h3 style="margin-bottom:8px;" data-i18n="fDoneTitle">Audit Request Received!</h3>
+          <p id="auditSuccessMsg" style="font-size:14px; color:var(--muted);"></p>
+        </div>
+      </div>
+
+      <div>
+        <span class="eyebrow" data-i18n="faqEyebrow">Common Questions</span>
+        <h3 class="section-title font-display" style="font-size:28px;" data-i18n="faqTitle">Frequently Asked Questions</h3>
+        <div class="faq-item open">
+          <button type="button" class="faq-q" data-i18n="fq1">How much ad budget do we need? <span>+</span></button>
+          <div class="faq-a" data-i18n="fa1">Most single-location clinics start seeing steady, qualified inquiries with $1,000–$2,500/month in direct ad spend.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" data-i18n="fq2">How quickly will we see results? <span>+</span></button>
+          <div class="faq-a" data-i18n="fa2">WhatsApp scripts, reminders, and Google Search ads typically improve bookings within 2–4 weeks.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" data-i18n="fq3">Are your ads medically compliant? <span>+</span></button>
+          <div class="faq-a" data-i18n="fa3">Yes. We avoid misleading guarantees and focus on patient education, doctor credentials, and ethical trust-building.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:12px;">
+            <div class="brand-img-box">
+              <img src="logo.jpg" alt="Dentiva Growth Logo" onerror="this.style.display='none';" />
+            </div>
+            <div>
+              <div class="brand-name font-display" style="color:var(--ivory);" data-i18n="brandName">OFOQ</div>
+              <div class="brand-sub" style="color:rgba(237,225,209,0.75);" data-i18n="brandTag">Dental Marketing & Clinic Growth</div>
+            </div>
+          </div>
+          <p style="font-size:13px; color:rgba(237,225,209,0.8); max-width:380px;" data-i18n="ftDesc">Helping dental clinics build patient trust, convert WhatsApp inquiries into booked appointments, and grow sustainably.</p>
+        </div>
+        <div>
+          <h4 style="font-size:12px; color:var(--caramel); text-transform:uppercase; margin-bottom:10px;" data-i18n="ftNav">Navigation</h4>
+          <div style="display:flex; flex-direction:column; gap:6px; font-size:13px; color:rgba(237,225,209,0.85);">
+            <a href="#services" data-i18n="navServices">Services</a>
+            <a href="#tools" data-i18n="navTools">Free Tools</a>
+            <a href="#cases" data-i18n="navCases">Case Studies</a>
+            <a href="#packages" data-i18n="navPackages">Packages</a>
+          </div>
+        </div>
+        <div>
+          <h4 style="font-size:12px; color:var(--caramel); text-transform:uppercase; margin-bottom:10px;" data-i18n="ftContact">Contact</h4>
+          <div style="font-size:13px; color:rgba(237,225,209,0.85); display:flex; flex-direction:column; gap:6px;">
+            <span>hello@dentivagrowth.com</span>
+            <span dir="ltr">+971 50 482 1930</span>
+            <span data-i18n="ftLoc">Dubai & Riyadh — Worldwide</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 OFOQ.</span>
+        <span data-i18n="ftPolicy">Privacy & Medical Advertising Compliant</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const I18N = {
+      en: {
+        brandName: "OFOQ",
+        brandTag: "Dental Marketing & Clinic Growth",
+        navServices: "Services",
+        navTools: "Free Tools",
+        navCases: "Case Studies",
+        navPackages: "Packages",
+        navJournal: "Guides",
+        navBooking: "Book Audit",
+        navCta: "Free Clinic Audit",
+        heroPill: "Dental Marketing & Patient Flow Architecture",
+        heroTitle: "Turn Patient Inquiries Into Calm, Predictable Chair-Time.",
+        heroDesc: "We help dental clinics attract high-trust patients, eliminate WhatsApp price-question drop-offs, reduce no-shows, and scale high-value treatments systematically.",
+        heroCta1: "Book a Free Clinic Marketing Audit →",
+        heroCta2: "Try Free Clinic Tools",
+        badge1: "✓ 100% Medical-Ethics Compliant",
+        badge2: "✓ Built for Chair-Time, Not Likes",
+        badge3: "✓ WhatsApp Conversion Included",
+        pillarTitle: "The 3-Pillar Clinic Growth System",
+        p1Title: "Attract High-Intent Patients",
+        p1Desc: "Google Maps, Search Ads & doctor-led Reels.",
+        p2Title: "Convert WhatsApp & Calls",
+        p2Desc: "Trust-first price scripts & 24h/2h reminders.",
+        p3Title: "Retain & Reactivate",
+        p3Desc: "6-month hygiene recall & treatment follow-up.",
+        srvEyebrow: "Comprehensive Clinic Growth",
+        srvTitle: "Everything Your Dental Practice Needs to Attract & Convert",
+        srvDesc: "From first Google search to confirmed chair-time and 6-month recall—designed specifically for dental clinics.",
+        s1Title: "Clinic Marketing Audit & Patient Journey",
+        s1Desc: "Full diagnostic of your website, Google Maps, ad accounts, and reception response speed.",
+        s1L1: "11-point funnel leak report",
+        s1L2: "Local competitor benchmark",
+        s1L3: "90-day priority roadmap",
+        s2Title: "WhatsApp Booking & No-Show System",
+        s2Desc: "Turn \"How much is it?\" messages into confirmed chair-time with empathetic scripts & reminders.",
+        s2L1: "Price-objection & reassurance scripts",
+        s2L2: "24h & 2h reminder automation",
+        s2L3: "No-show recovery follow-ups",
+        s3Title: "Google Business Profile & Reviews",
+        s3Desc: "Rank in the top 3 local map pack for implants, veneers, and orthodontics.",
+        s3L1: "Category & keyword optimization",
+        s3L2: "Post-visit QR & WhatsApp review flow",
+        s3L3: "Compliant review-reply templates",
+        s4Title: "High-Converting Clinic Website",
+        s4Desc: "Calm, mobile-first clinic websites designed around patient trust and frictionless booking.",
+        s4L1: "Treatment-specific landing pages",
+        s4L2: "Mobile-first appointment flow",
+        s4L3: "Bilingual RTL/LTR readiness",
+        s5Title: "Targeted Meta & Google Search Ads",
+        s5Desc: "Attract high-intent patients—not bargain hunters—using compliant dental ad creative.",
+        s5L1: "Google Search high-intent campaigns",
+        s5L2: "Instagram & Facebook WhatsApp ads",
+        s5L3: "Weekly cost-per-booking optimization",
+        s6Title: "Patient Flow & Internal Conversion",
+        s6Desc: "Align reception, treatment coordinators, and 6-month recall so first visits become lifelong patients.",
+        s6L1: "Reception call & inquiry scoring",
+        s6L2: "6-month hygiene & recall automation",
+        s6L3: "Treatment acceptance follow-up",
+        toolsEyebrow: "Interactive Clinic Toolkit",
+        toolsTitle: "Free Dental Growth Tools",
+        tab1: "ROI & Booking Estimator",
+        tab2: "WhatsApp Reply Generator",
+        tab3: "11-Point Clinic Check",
+        tab4: "Patient Persona Builder",
+        estBudgetLbl: "Monthly Ad Budget",
+        estCaseLbl: "Average Case Value",
+        estRateLbl: "Inquiry-to-Booking Rate",
+        outInqLbl: "Est. Inquiries",
+        outBookLbl: "Booked Patients",
+        outCpbLbl: "Cost / Booking",
+        outRevLbl: "Projected Return",
+        waSelectLbl: "Select Patient Scenario",
+        waCopy: "Copy Reply",
+        chkScoreLbl: "Clinic Readiness Score",
+        perTreatLbl: "Treatment Focus",
+        perProfLbl: "Patient Profile",
+        caseEyebrow: "Proven Clinic Outcomes",
+        caseTitle: "Case Studies & Portfolio",
+        c1Name: "Noor Dental Studio",
+        c1Loc: "Dubai, UAE",
+        c1Desc: "Implemented value-first WhatsApp price-objection scripts & 24h reminders. Show-up rate rose from 58% to 86% and implant bookings grew 64% in 90 days.",
+        c2Name: "Al-Bayan Implant & Ortho",
+        c2Loc: "Riyadh, KSA",
+        c2Desc: "Rebuilt Google Search campaigns around high-intent treatments paired with doctor-led Reels. Cost per qualified patient dropped by 41%.",
+        pkgEyebrow: "Transparent Growth Tiers",
+        pkgTitle: "Packages & Clinic Systems",
+        pk1Name: "Starter / Launch",
+        pk1Sub: "For single-chair clinics building local trust & steady inquiries.",
+        pk1F1: "Google Business Profile & Reviews",
+        pk1F2: "WhatsApp Price & Reminder Scripts",
+        pk1F3: "1 Core Paid Campaign (Meta or Google)",
+        pk2Name: "Growth & Conversion",
+        pk2Sub: "Most popular for multi-chair clinics scaling high-value treatments.",
+        pk2F1: "High-Converting Landing Pages",
+        pk2F2: "Dual-Channel Ads (Google + Meta)",
+        pk2F3: "Full No-Show & Recall Automation",
+        pk2F4: "8 Doctor-Led Reel Scripts / month",
+        pk3Name: "Full Clinic Scale",
+        pk3Sub: "For dental groups & flagship centers needing end-to-end growth.",
+        pk3Price: "Custom",
+        pk3F1: "Full Bilingual Website & Multi-Branch",
+        pk3F2: "Omnichannel Ads & Dental Tourism",
+        pk3F3: "Dedicated Growth Strategist",
+        pkBtn: "Request Tier",
+        pkNote: "Direct ad spend billed separately.",
+        pkNote3: "Book a free audit for a custom quote.",
+        jrnEyebrow: "Clinic Growth Playbook",
+        jrnTitle: "Educational Guides & Patient Flow",
+        j1Tag: "Patient Flow",
+        j1Title: "Why Dental Ads Fail Without a Reception System",
+        j1Desc: "Most clinics don’t have a traffic problem—they have a conversion leak between the first WhatsApp message and the dental chair.",
+        j2Tag: "Local SEO",
+        j2Title: "Google Maps Dominance for Dental Clinics",
+        j2Desc: "How to structure your Google Business Profile, treatment categories, and review velocity to outrank larger chains.",
+        j3Tag: "Recall",
+        j3Title: "Reactivating Past Patients for Hygiene & Checkups",
+        j3Desc: "Acquiring a new patient costs 5x more than reactivating an existing one who already trusts your doctors.",
+        bkEyebrow: "Free 1-on-1 Consultation",
+        bkTitle: "Book Your Free Clinic Marketing Audit",
+        fName: "Your Name *",
+        fClinic: "Clinic Name *",
+        fCity: "City / Region",
+        fPhone: "WhatsApp / Phone *",
+        fSubmit: "Request Free Clinic Audit",
+        fDoneTitle: "Audit Request Received!",
+        faqEyebrow: "Common Questions",
+        faqTitle: "Frequently Asked Questions",
+        fq1: "How much ad budget do we need? +",
+        fa1: "Most single-location clinics start seeing steady, qualified inquiries with $1,000–$2,500/month in direct ad spend.",
+        fq2: "How quickly will we see results? +",
+        fa2: "WhatsApp scripts, reminders, and Google Search ads typically improve bookings within 2–4 weeks.",
+        fq3: "Are your ads medically compliant? +",
+        fa3: "Yes. We avoid misleading guarantees and focus on patient education, doctor credentials, and ethical trust-building.",
+        ftDesc: "Helping dental clinics build patient trust, convert WhatsApp inquiries into booked appointments, and grow sustainably.",
+        ftNav: "Navigation",
+        ftContact: "Contact",
+        ftLoc: "Dubai & Riyadh — Worldwide",
+        ftPolicy: "Privacy & Medical Advertising Compliant"
+      },
+      ar: {
+        brandName: "OFOQ | أفق",
+        brandTag: "أنظمة تسويق ونمو عيادات الأسنان",
+        navServices: "الخدمات",
+        navTools: "أدوات مجانية",
+        navCases: "قصص النجاح",
+        navPackages: "الباقات",
+        navJournal: "الأدلة",
+        navBooking: "احجز تدقيقاً",
+        navCta: "تدقيق مجاني للعيادة",
+        heroPill: "هندسة تسويق عيادات الأسنان وتدفق المرضى",
+        heroTitle: "حوّل استفسارات المرضى إلى مواعيد مؤكدة ونمو مستقر لعيادتك.",
+        heroDesc: "نساعد عيادات الأسنان على استقطاب مرضى يثقون بكم، ومعالجة تسرب استفسارات الأسعار على واتساب، وتقليل الغياب، وتوسيع العلاجات عالية القيمة.",
+        heroCta1: "احجز تدقيقاً مجانياً لعيادتك ←",
+        heroCta2: "جرّب أدوات العيادة المجانية",
+        badge1: "✓ متوافق تماماً مع أخلاقيات المهنة",
+        badge2: "✓ مصمم لملء المواعيد لا للإعجابات",
+        badge3: "✓ يشمل نظام تحويل الواتساب",
+        pillarTitle: "نظام نمو العيادة ثلاثي الركائز",
+        p1Title: "استقطاب مرضى جادين",
+        p1Desc: "خرائط جوجل، إعلانات البحث، وريلز الأطباء.",
+        p2Title: "تحويل الواتساب والمكالمات",
+        p2Desc: "سكربتات أسعار احترافية وتذكيرات آلية.",
+        p3Title: "الاحتفاظ بالمرضى واسترجاعهم",
+        p3Desc: "متابعة التنظيف الدوري وخطط العلاج.",
+        srvEyebrow: "نمو شامل للعيادة",
+        srvTitle: "كل ما تحتاجه عيادتك لاستقطاب المرضى وتحويلهم",
+        srvDesc: "من أول بحث في جوجل حتى تأكيد الموعد والمتابعة الدورية — مصمم خصيصاً لعيادات الأسنان.",
+        s1Title: "تدقيق تسويق العيادة ومراجعة رحلة المريض",
+        s1Desc: "تشخيص شامل لموقعك وخرائط جوجل وحسابات الإعلانات وسرعة رد الاستقبال.",
+        s1L1: "تقرير تسرب القمع من 11 نقطة",
+        s1L2: "مقارنة المنافسين المحليين",
+        s1L3: "خارطة طريق لأول 90 يوماً",
+        s2Title: "نظام حجز واتساب وتقليل الغياب",
+        s2Desc: "حوّل رسائل \"بكم السعر؟\" إلى مواعيد مؤكدة عبر ردود احترافية وتذكيرات آلية.",
+        s2L1: "سكربتات الرد على استفسارات السعر",
+        s2L2: "تذكيرات آلية قبل 24 ساعة وساعتين",
+        s2L3: "متابعة استرجاع المواعيد الفائتة",
+        s3Title: "تحسين خرائط جوجل ومحرك التقييمات",
+        s3Desc: "تصدّر نتائج البحث المحلية لعلاجات الزراعة والتقويم والتجميل.",
+        s3L1: "تحسين الفئات والكلمات المفتاحية",
+        s3L2: "نظام طلب التقييم بعد الزيارة",
+        s3L3: "قوالب رد احترافية على التقييمات",
+        s4Title: "موقع عيادة عالي التحويل",
+        s4Desc: "مواقع عيادات هادئة وسريعة على الجوال مصممة لبناء الثقة وتسهيل الحجز.",
+        s4L1: "صفحات هبوط لكل علاج",
+        s4L2: "نموذج طلب موعد سريع للجوال",
+        s4L3: "دعم كامل للعربية والإنجليزية",
+        s5Title: "حملات ميتا وبحث جوجل المستهدفة",
+        s5Desc: "استقطاب مرضى جادين عبر إعلانات متوافقة مع السياسات الطبية.",
+        s5L1: "حملات بحث جوجل عالية النية",
+        s5L2: "إعلانات إنستغرام وفيسبوك للواتساب",
+        s5L3: "تحسين أسبوعي لتكلفة الحجز",
+        s6Title: "نظام تدفق المرضى والتحويل الداخلي",
+        s6Desc: "مواءمة الاستقبال ومتابعة الزيارات الدورية لتحويل الزائر الأول لمريض دائم.",
+        s6L1: "تقييم مكالمات واستفسارات الاستقبال",
+        s6L2: "أتمتة متابعة التنظيف والمراجعة",
+        s6L3: "متابعة خطط العلاج غير المكتملة",
+        toolsEyebrow: "أدوات تفاعلية مجانية للعيادات",
+        toolsTitle: "أدوات مجانية لنمو عيادتك",
+        tab1: "حاسبة العائد والحجوزات",
+        tab2: "مولد ردود واتساب",
+        tab3: "فحص العيادة (11 نقطة)",
+        tab4: "بناء شخصية المريض",
+        estBudgetLbl: "ميزانية الإعلانات الشهرية",
+        estCaseLbl: "متوسط قيمة الحالة العلاجية",
+        estRateLbl: "معدل تحويل الاستفسار إلى موعد",
+        outInqLbl: "الاستفسارات المتوقعة",
+        outBookLbl: "المواعيد المؤكدة",
+        outCpbLbl: "تكلفة الموعد",
+        outRevLbl: "العائد المتوقع",
+        waSelectLbl: "اختر سيناريو المريض",
+        waCopy: "نسخ الرد",
+        chkScoreLbl: "درجة جاهزية العيادة",
+        perTreatLbl: "العلاج المستهدف",
+        perProfLbl: "ملف المريض",
+        caseEyebrow: "نتائج مثبتة للعيادات",
+        caseTitle: "قصص النجاح ومعرض الأعمال",
+        c1Name: "استوديو نور لطب الأسنان",
+        c1Loc: "دبي، الإمارات",
+        c1Desc: "تطبيق سكربتات واتساب توضح القيمة مع تذكيرات آلية. ارتفع الحضور من 58% إلى 86% وزادت حجوزات الزراعة 64% خلال 90 يوماً.",
+        c2Name: "مركز البيان للزراعة والتقويم",
+        c2Loc: "الرياض، السعودية",
+        c2Desc: "إعادة بناء حملات بحث جوجل حول العلاجات عالية النية مع ريلز الأطباء، مما خفض تكلفة المريض المؤهل بنسبة 41%.",
+        pkgEyebrow: "باقات نمو واضحة وشفافة",
+        pkgTitle: "الباقات وأنظمة النمو",
+        pk1Name: "باقة الانطلاق",
+        pk1Sub: "للعيادات ذات الكرسي الواحد لبناء الثقة المحلية وتدفق الاستفسارات.",
+        pk1F1: "تحسين خرائط جوجل والتقييمات",
+        pk1F2: "سكربتات واتساب للأسعار والتذكيرات",
+        pk1F3: "حملة إعلانية أساسية (ميتا أو جوجل)",
+        pk2Name: "باقة النمو والتحويل",
+        pk2Sub: "الأكثر طلباً للعيادات متعددة الكراسي لتوسيع العلاجات عالية القيمة.",
+        pk2F1: "صفحات هبوط عالية التحويل",
+        pk2F2: "إعلانات مزدوجة (جوجل + ميتا)",
+        pk2F3: "أتمتة كاملة لتقليل الغياب والاسترجاع",
+        pk2F4: "8 سكربتات ريلز للأطباء شهرياً",
+        pk3Name: "باقة التوسع الشامل",
+        pk3Sub: "للمجموعات الطبية والمراكز الكبرى الباحثة عن نمو متكامل.",
+        pk3Price: "مخصص",
+        pk3F1: "موقع ثنائي اللغة وحجز متعدد الفروع",
+        pk3F2: "استحواذ إعلاني شامل وسياحة علاجية",
+        pk3F3: "استراتيجي نمو مخصص",
+        pkBtn: "اطلب الباقة",
+        pkNote: "ميزانية الإعلانات تُدفع مباشرة للمنصات.",
+        pkNote3: "احجز تدقيقاً مجانياً للحصول على عرض مخصص.",
+        jrnEyebrow: "دليل نمو العيادات",
+        jrnTitle: "الأدلة التعليمية وتدفق المرضى",
+        j1Tag: "تدفق المرضى",
+        j1Title: "لماذا تفشل إعلانات الأسنان بدون نظام استقبال؟",
+        j1Desc: "معظم العيادات لا تعاني من نقص الزوار، بل من تسرب بين أول رسالة واتساب وكرسي العلاج.",
+        j2Tag: "السيو المحلي",
+        j2Title: "السيطرة على خرائط جوجل لعيادات الأسنان",
+        j2Desc: "كيف ترتب ملفك التجاري وفئات العلاجات وسرعة التقييمات لتتفوق على المراكز الكبرى.",
+        j3Tag: "استرجاع المرضى",
+        j3Title: "إعادة تنشيط المرضى السابقين للتنظيف والفحص",
+        j3Desc: "استقطاب مريض جديد يكلف 5 أضعاف إعادة تنشيط مريض حالي يثق بأطبائك.",
+        bkEyebrow: "استشارة مجانية للعيادة",
+        bkTitle: "احجز تدقيقاً مجانياً لتسويق عيادتك",
+        fName: "الاسم الكامل *",
+        fClinic: "اسم العيادة *",
+        fCity: "المدينة / المنطقة",
+        fPhone: "رقم الواتساب / الهاتف *",
+        fSubmit: "أرسل طلب التدقيق المجاني",
+        fDoneTitle: "تم استلام طلب التدقيق بنجاح!",
+        faqEyebrow: "الأسئلة الشائعة",
+        faqTitle: "أسئلة أصحاب العيادات",
+        fq1: "ما هي الميزانية الإعلانية المطلوبة؟ +",
+        fa1: "تبدأ معظم العيادات برؤية استفسارات مؤهلة ومستقرة بميزانية إعلانية بين 1,000 و2,500 دولار شهرياً.",
+        fq2: "كم من الوقت نحتاج لرؤية النتائج؟ +",
+        fa2: "سكربتات الواتساب وتذكيرات المواعيد وإعلانات البحث تحقق تحسناً ملموساً خلال 2 إلى 4 أسابيع.",
+        fq3: "هل الإعلانات متوافقة مع الأنظمة الطبية؟ +",
+        fa3: "نعم، نتجنب الوعود المضللة ونركز على تثقيف المريض وإبراز كفاءة الطبيب وبناء الثقة.",
+        ftDesc: "نساعد عيادات الأسنان على بناء ثقة المرضى وتحويل استفسارات واتساب إلى مواعيد مؤكدة ونمو مستدام.",
+        ftNav: "روابط سريعة",
+        ftContact: "تواصل معنا",
+        ftLoc: "دبي والرياض — نخدم العيادات في كل مكان",
+        ftPolicy: "متوافق مع سياسات الخصوصية والإعلان الطبي"
+      }
+    };
+
+    const WA_SCRIPTS = {
+      price: {
+        en: "Hello! Thank you for reaching out. Because every smile is unique, our specialist first performs a gentle digital exam and X-ray so we can give you an exact, transparent treatment plan with zero surprises. Consultations start at [Price]. Would you prefer a morning or afternoon slot this week?",
+        ar: "أهلاً بك! يسعدنا تواصلك معنا. لأن كل حالة تختلف عن الأخرى، يقوم الطبيب المختص أولاً بفحص رقمي دقيق مع الأشعة لنقدم لك خطة علاجية واضحة وسعراً دقيقاً دون أي مفاجآت. تبدأ الاستشارة من [السعر]. هل تفضل موعداً صباحياً أم مسائياً هذا الأسبوع؟"
+      },
+      expensive: {
+        en: "I completely understand—dental care is an important investment. Our fee reflects certified materials, specialist-led care, and a comfort-first experience designed to last for years. We can start with a simple consultation to walk you through phased options.",
+        ar: "أتفهمك تماماً، فالعناية بالأسنان استثمار مهم لصحتك. تشمل التكلفة خامات معتمدة عالمياً، ورعاية على يد طبيب مختص، وتجربة مريحة تدوم لسنوات. يمكننا البدء باستشارة بسيطة ليشرح لك الطبيب خيارات التقسيط أو المراحل المناسبة لميزانيتك."
+      },
+      confirm: {
+        en: "Your appointment with Dr. [Name] is confirmed for [Day, Date] at [Time]. Please arrive 10 minutes early—if anything comes up, just reply here and we'll gladly reschedule.",
+        ar: "تم تأكيد موعدك مع د. [الاسم] يوم [اليوم] الساعة [الوقت]. نرجو الحضور قبل الموعد بـ 10 دقائق، وفي حال رغبت بتعديل الموعد يسعدنا خدمتك هنا."
+      },
+      reminder: {
+        en: "Warm reminder from [Clinic Name]: we're looking forward to seeing you tomorrow at [Time] with Dr. [Name]. Please reply with '1' to confirm your visit.",
+        ar: "تذكير لطيف من [اسم العيادة]: يسعدنا استقبالك غداً الساعة [الوقت] مع د. [الاسم]. يرجى الرد برقم '1' لتأكيد حضورك."
+      }
+    };
+
+    const CHECKLIST = [
+      { en: "Reply to WhatsApp & Instagram DMs within 5 minutes", ar: "الرد على رسائل واتساب وإنستغرام خلال 5 دقائق" },
+      { en: "Google Business Profile has 50+ recent reviews (4.7★+)", ar: "ملف خرائط جوجل يحتوي على 50+ تقييم حديث" },
+      { en: "Specific treatment pages (Implants, Ortho, Veneers)", ar: "صفحات مخصصة لكل علاج (زراعة، تقويم، تجميل)" },
+      { en: "24h + 2h automated appointment reminders active", ar: "تفعيل تذكيرات المواعيد قبل 24 ساعة وساعتين" },
+      { en: "Value-first price-objection scripts for reception", ar: "سكربتات احترافية للاستقبال للرد على أسئلة الأسعار" },
+      { en: "Mobile website loads in under 3 seconds", ar: "سرعة تحميل الموقع على الجوال أقل من 3 ثوانٍ" },
+      { en: "Clear doctor credentials & warm clinic photos", ar: "عرض مؤهلات الأطباء وصور حقيقية للعيادة" },
+      { en: "6-month hygiene & checkup recall system", ar: "نظام متابعة واسترجاع المرضى كل 6 أشهر" },
+      { en: "Ad campaigns target high-intent local patients", ar: "حملات الإعلانات تستهدف مرضى جادين محلياً" },
+      { en: "No-show recovery follow-up within 24 hours", ar: "متابعة استرجاع المرضى المتغيبين خلال 24 ساعة" },
+      { en: "Monthly tracking of Cost per Booked Appointment", ar: "قياس شهري لتكلفة الموعد المؤكد" }
+    ];
+
+    let lang = "en";
+    let checkedSet = new Set([0, 1, 5]);
+
+    function applyLang() {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.getElementById("langToggle").textContent = lang === "ar" ? "English" : "العربية";
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (I18N[lang][key]) el.textContent = I18N[lang][key];
+      });
+
+      updateWa();
+      renderChecklist();
+      updatePersona();
+    }
+
+    document.getElementById("langToggle").addEventListener("click", () => {
+      lang = lang === "en" ? "ar" : "en";
+      applyLang();
+    });
+
+    document.getElementById("mobileToggle").addEventListener("click", () => {
+      document.getElementById("mobileMenu").classList.toggle("open");
+    });
+
+    // Tabs
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll(".tool-pane").forEach((p) => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("pane-" + btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    // Estimator
+    function updateEstimator() {
+      const budget = Number(document.getElementById("estBudget").value);
+      const caseVal = Number(document.getElementById("estCase").value);
+      const rate = Number(document.getElementById("estRate").value);
+
+      document.getElementById("estBudgetVal").textContent = "$" + budget.toLocaleString();
+      document.getElementById("estCaseVal").textContent = "$" + caseVal.toLocaleString();
+      document.getElementById("estRateVal").textContent = rate + "%";
+
+      const inq = Math.round(budget / 18);
+      const booked = Math.max(1, Math.round((inq * rate) / 100));
+      const cpb = Math.round(budget / booked);
+      const rev = booked * caseVal;
+
+      document.getElementById("outInquiries").textContent = inq;
+      document.getElementById("outBooked").textContent = booked;
+      document.getElementById("outCpb").textContent = "$" + cpb;
+      document.getElementById("outRev").textContent = "$" + rev.toLocaleString();
+    }
+    ["estBudget", "estCase", "estRate"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", updateEstimator);
+    });
+
+    // WhatsApp Generator
+    function updateWa() {
+      const val = document.getElementById("waScenario").value;
+      document.getElementById("waOutput").textContent = WA_SCRIPTS[val][lang];
+    }
+    document.getElementById("waScenario").addEventListener("change", updateWa);
+    document.getElementById("waCopyBtn").addEventListener("click", () => {
+      const text = document.getElementById("waOutput").textContent;
+      if (navigator.clipboard) navigator.clipboard.writeText(text);
+      const btn = document.getElementById("waCopyBtn");
+      btn.textContent = lang === "ar" ? "تم النسخ ✓" : "Copied ✓";
+      setTimeout(() => { btn.textContent = I18N[lang].waCopy; }, 1500);
+    });
+
+    // Checklist
+    function renderChecklist() {
+      const wrap = document.getElementById("chkList");
+      wrap.innerHTML = "";
+      CHECKLIST.forEach((item, idx) => {
+        const label = document.createElement("label");
+        label.className = "card";
+        label.style.padding = "12px 14px";
+        label.style.display = "flex";
+        label.style.gap = "10px";
+        label.style.alignItems = "flex-start";
+        label.style.cursor = "pointer";
+
+        const cb = document.createElement("input");
+        cb.type = "checkbox";
+        cb.checked = checkedSet.has(idx);
+        cb.style.marginTop = "4px";
+        cb.addEventListener("change", () => {
+          if (cb.checked) checkedSet.add(idx);
+          else checkedSet.delete(idx);
+          renderChecklist();
+        });
+
+        const span = document.createElement("span");
+        span.style.fontSize = "13px";
+        span.textContent = item[lang];
+
+        label.appendChild(cb);
+        label.appendChild(span);
+        wrap.appendChild(label);
+      });
+
+      document.getElementById("chkScore").textContent = checkedSet.size + " / " + CHECKLIST.length;
+      document.getElementById("chkAdvice").textContent =
+        checkedSet.size >= 8
+          ? (lang === "ar" ? "أساس قوي! ركّز الآن على توسيع إعلانات البحث واسترجاع المرضى." : "Strong foundation! Focus on scaling high-intent search & recall.")
+          : (lang === "ar" ? "لديك نقاط تسرب واضحة — معالجة العناصر غير المحددة قد ترفع حجوزاتك 30-50%." : "You have key conversion leaks—fixing unchecked items can lift bookings by 30–50%.");
+    }
+
+    // Persona Builder
+    function updatePersona() {
+      const t = document.getElementById("perTreatment").value;
+      const p = document.getElementById("perProfile").value;
+      const map = {
+        implants: {
+          en: { d: "Permanent, natural teeth to eat & smile confidently.", f: "Surgical pain & hidden costs.", a: "Highlight 3D guided painless placement & phased pricing." },
+          ar: { d: "أسنان ثابتة وطبيعية للأكل والابتسام بثقة.", f: "ألم الجراحة والتكاليف المخفية.", a: "ركّز على الزراعة الموجهة بدون ألم ووضوح خطة الدفع." }
+        },
+        ortho: {
+          en: { d: "Straighter teeth without bulky metal brackets.", f: "Long timelines & unclear installments.", a: "Showcase 6–12 month clear aligner timelines & digital preview." },
+          ar: { d: "أسنان متناسقة دون تقويم معدني ظاهر.", f: "طول مدة العلاج أو عدم وضوح الأقساط.", a: "اعرض مدة التقويم الشفاف ومعاينة النتيجة رقمياً." }
+        },
+        veneers: {
+          en: { d: "Bright, harmonious smile that still looks natural.", f: "Aggressive tooth shaving or artificial white look.", a: "Emphasize minimal-prep conservation & trial smile mockups." },
+          ar: { d: "ابتسامة مشرقة تبدو طبيعية تماماً.", f: "برد الأسنان المبالغ فيه أو المظهر المصطنع.", a: "أكد على الحفاظ على بنية السن وتجربة الابتسامة قبل التثبيت." }
+        }
+      }[t][lang];
+
+      const note = p === "anxious"
+        ? (lang === "ar" ? " (ركّز على الهدوء والرعاية بدون ألم)" : " (Emphasize gentle, unhurried care.)")
+        : (lang === "ar" ? " (ركّز على الالتزام بالوقت)" : " (Emphasize fast, on-time appointments.)");
+
+      document.getElementById("personaOutput").innerHTML =
+        `<p style="margin-bottom:8px;"><strong>${lang === "ar" ? "الرغبة:" : "Desire:"}</strong> ${map.d}</p>` +
+        `<p style="margin-bottom:8px;"><strong>${lang === "ar" ? "القلق:" : "Fear:"}</strong> ${map.f}</p>` +
+        `<p style="background:var(--beige); padding:10px; border-radius:10px; color:var(--chocolate);"><strong>${lang === "ar" ? "زاوية الرسالة:" : "Messaging Angle:"}</strong> ${map.a}${note}</p>`;
+    }
+    document.getElementById("perTreatment").addEventListener("change", updatePersona);
+    document.getElementById("perProfile").addEventListener("change", updatePersona);
+
+    // FAQ
+    document.querySelectorAll(".faq-q").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        btn.parentElement.classList.toggle("open");
+      });
+    });
+
+    // Booking Form
+    document.getElementById("auditForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("inpName").value.trim();
+      const clinic = document.getElementById("inpClinic").value.trim();
+      const phone = document.getElementById("inpPhone").value.trim();
+      document.getElementById("auditForm").style.display = "none";
+      document.getElementById("auditSuccess").style.display = "block";
+      document.getElementById("auditSuccessMsg").textContent =
+        lang === "ar"
+          ? `شكراً لك ${name}. سيتواصل فريقنا مع ${clinic} عبر واتساب (${phone}) خلال 24 ساعة.`
+          : `Thank you, ${name}. Our team will reach out to ${clinic} via WhatsApp (${phone}) within 24 hours.`;
+    });
+
+    // Init
+    applyLang();
+    updateEstimator();
+  </script>
+</body>
+</html>

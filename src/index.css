@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-chocolate: #42291F;
+    --color-chocolate-deep: #2E1B14;
+    --color-beige: #EDE1D1;
+    --color-caramel: #B88A60;
+    --color-ivory: #F8F3EC;
+    --color-ink-muted: #6B5347;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F8F3EC;
+    color: #42291F;
+    font-family: 'Plus Jakarta Sans', 'Cairo', system-ui, -apple-system, sans-serif;
+  }
+
+  [dir="rtl"] body {
+    font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', 'Cairo', Georgia, serif;
+}
+
+[dir="rtl"] .font-display {
+  font-family: 'Cairo', Georgia, serif;
+}
+
+/* Custom subtle range slider styling */
+input[type="range"] {
+  accent-color: #42291F;
+}
