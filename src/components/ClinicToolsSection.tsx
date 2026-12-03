@@ -199,7 +199,7 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
                 <div>
                   <div className="flex justify-between text-sm font-semibold mb-2">
                     <span>{lang === 'en' ? 'Monthly Ad Budget' : 'ميزانية الإعلانات الشهرية'}</span>
-                    <span className="text-[#B88A60]">${adBudget.toLocaleString()}</span>
+                    <span className="font-bold text-[#8C6239] dark:text-[#E5B88B]">${adBudget.toLocaleString()}</span>
                   </div>
                   <input
                     type="range"
@@ -215,7 +215,7 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
                 <div>
                   <div className="flex justify-between text-sm font-semibold mb-2">
                     <span>{lang === 'en' ? 'Average Case Value' : 'متوسط قيمة الحالة العلاجية'}</span>
-                    <span className="text-[#B88A60]">${caseValue.toLocaleString()}</span>
+                    <span className="font-bold text-[#8C6239] dark:text-[#E5B88B]">${caseValue.toLocaleString()}</span>
                   </div>
                   <input
                     type="range"
@@ -231,7 +231,7 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
                 <div>
                   <div className="flex justify-between text-sm font-semibold mb-2">
                     <span>{lang === 'en' ? 'Inquiry-to-Booking Rate' : 'معدل تحويل الاستفسار إلى موعد'}</span>
-                    <span className="text-[#B88A60]">{bookingRate}%</span>
+                    <span className="font-bold text-[#8C6239] dark:text-[#E5B88B]">{bookingRate}%</span>
                   </div>
                   <input
                     type="range"
@@ -252,9 +252,9 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
                   { label: { en: 'Cost / Booking', ar: 'تكلفة الحجز الواحد' }, value: `$${costPerBooking}` },
                   { label: { en: 'Projected Return', ar: 'العائد المتوقع' }, value: `$${projectedRevenue.toLocaleString()}` },
                 ].map((stat, i) => (
-                  <div key={i} className="bg-[#F8F3EC] border border-[#B88A60]/30 rounded-2xl p-4 text-center">
-                    <div className="font-display text-2xl sm:text-3xl font-bold text-[#42291F]">{stat.value}</div>
-                    <div className="text-xs text-[#6B5347] mt-1">{stat.label[lang]}</div>
+                  <div key={i} className="bg-[#F8F3EC] dark:bg-[#261812] border border-[#B88A60]/30 rounded-2xl p-4 text-center">
+                    <div className="font-display text-2xl sm:text-3xl font-bold text-[#42291F] dark:text-[#F8F3EC]">{stat.value}</div>
+                    <div className="text-xs text-[#6B5347] dark:text-[#CBB8A6] mt-1">{stat.label[lang]}</div>
                   </div>
                 ))}
               </div>
@@ -311,7 +311,7 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
                   <div className="text-xs font-bold uppercase text-[#B88A60]">
                     {lang === 'en' ? 'Clinic Readiness Score' : 'درجة جاهزية العيادة'}
                   </div>
-                  <div className="font-display text-3xl font-bold text-[#42291F]">
+                  <div className="font-display text-3xl font-bold text-[#42291F] dark:text-[#F8F3EC]">
                     {checked.length} / {CHECKLIST_ITEMS.length}
                   </div>
                 </div>

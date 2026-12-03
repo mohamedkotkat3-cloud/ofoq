@@ -234,7 +234,7 @@ export const PACKAGES: PackageTier[] = [
       en: 'For single-chair clinics building local trust & steady inquiries.',
       ar: 'مناسبة للعيادات ذات الكرسي الواحد التي تبني ثقة محلية واستفسارات منتظمة.',
     },
-    price: { en: '$1,200', ar: '$1,200' },
+    price: { en: '$100', ar: '$100' },
     period: { en: '/ month', ar: '/ شهرياً' },
     features: {
       en: [
@@ -262,7 +262,7 @@ export const PACKAGES: PackageTier[] = [
       en: 'Most popular for multi-chair clinics scaling high-value treatments.',
       ar: 'الأنسب للعيادات متعددة الكراسي التي تهدف لتنمية الحالات الأعلى قيمة.',
     },
-    price: { en: '$2,400', ar: '$2,400' },
+    price: { en: '$250', ar: '$250' },
     period: { en: '/ month', ar: '/ شهرياً' },
     highlighted: true,
     badge: { en: 'Most Popular', ar: 'الأكثر اختياراً' },
