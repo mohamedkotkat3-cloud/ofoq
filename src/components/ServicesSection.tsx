@@ -32,17 +32,17 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ lang }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-12">
           <span className="text-xs font-bold uppercase tracking-wider text-[#B88A60]">
-            {lang === 'en' ? 'Comprehensive Clinic Growth' : 'نمو شامل للعيادة'}
+            {lang === 'en' ? 'Comprehensive Clinic Growth' : 'نمو متكامل لعيادتك'}
           </span>
           <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#42291F] mt-2">
             {lang === 'en'
               ? 'Everything Your Dental Practice Needs to Attract & Convert'
-              : 'كل ما تحتاجه عيادتك لاستقطاب المرضى وتحويلهم'}
+              : 'كل ما تحتاجه عيادتك لجذب المرضى وتحويلهم إلى حجوزات'}
           </h2>
           <p className="text-sm sm:text-base text-[#6B5347] mt-3">
             {lang === 'en'
               ? 'From first Google search to confirmed chair-time and 6-month recall—designed specifically for dental clinics.'
-              : 'من أول بحث في جوجل حتى تأكيد الموعد والمتابعة الدورية — مصمم خصيصاً لعيادات الأسنان.'}
+              : 'من أول بحث على جوجل وحتى تأكيد الموعد داخل العيادة والمتابعة كل 6 أشهر — مصمم خصيصاً لعيادات الأسنان.'}
           </p>
         </div>
 

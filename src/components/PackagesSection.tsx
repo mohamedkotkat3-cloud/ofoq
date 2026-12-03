@@ -13,10 +13,10 @@ export const PackagesSection: React.FC<PackagesSectionProps> = ({ lang }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <span className="text-xs font-bold uppercase tracking-wider text-[#B88A60]">
-            {lang === 'en' ? 'Transparent Growth Tiers' : 'باقات نمو واضحة وشفافة'}
+            {lang === 'en' ? 'Transparent Growth Tiers' : 'باقات نمو واضحة'}
           </span>
           <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#42291F] mt-2">
-            {lang === 'en' ? 'Packages & Clinic Systems' : 'الباقات وأنظمة النمو'}
+            {lang === 'en' ? 'Packages & Clinic Systems' : 'الباقات وأنظمة العيادة'}
           </h2>
           <p className="text-sm sm:text-base text-[#6B5347] mt-3">
             {lang === 'en'

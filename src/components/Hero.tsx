@@ -15,21 +15,21 @@ export const Hero: React.FC<HeroProps> = ({ lang }) => {
       icon: ShieldCheck,
       text: {
         en: '100% Medical-Ethics Compliant',
-        ar: 'متوافق تماماً مع أخلاقيات المهنة',
+        ar: 'ملتزم بأخلاقيات وضوابط الإعلان الطبي',
       },
     },
     {
       icon: CalendarCheck2,
       text: {
-        en: 'Built for Chair-Time, Not Vanity Likes',
-        ar: 'مصمم لملء المواعيد لا لمجرد الإعجابات',
+        en: 'Built for Chair-Time, Not Likes',
+        ar: 'مبني لحجوزات فعلية في العيادة وليس مجرد لايكات',
       },
     },
     {
       icon: Sparkles,
       text: {
-        en: 'WhatsApp & Reception Conversion Included',
-        ar: 'يشمل نظام تحويل الواتساب والاستقبال',
+        en: 'WhatsApp Conversion Included',
+        ar: 'يشمل تحسين التحويل والرد عبر واتساب',
       },
     },
   ];
@@ -44,20 +44,20 @@ export const Hero: React.FC<HeroProps> = ({ lang }) => {
               <span>
                 {lang === 'en'
                   ? 'Dental Marketing & Patient Flow Architecture'
-                  : 'هندسة تسويق عيادات الأسنان وتدفق المرضى'}
+                  : 'منظومة تسويق عيادات الأسنان وتدفق المرضى'}
               </span>
             </div>
 
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-[#42291F] leading-[1.12] tracking-tight">
               {lang === 'en'
                 ? 'Turn Patient Inquiries Into Calm, Predictable Chair-Time.'
-                : 'حوّل استفسارات المرضى إلى مواعيد مؤكدة ونمو مستقر لعيادتك.'}
+                : 'حوّل استفسارات المرضى إلى مواعيد هادئة وحجوزات مستقرة داخل العيادة.'}
             </h1>
 
             <p className="text-base sm:text-lg text-[#6B5347] max-w-2xl leading-relaxed">
               {lang === 'en'
                 ? 'We help dental clinics attract high-trust patients, eliminate WhatsApp price-question drop-offs, reduce no-shows, and scale high-value treatments systematically.'
-                : 'نساعد عيادات الأسنان على استقطاب مرضى يثقون بكم، ومعالجة تسرب استفسارات الأسعار على واتساب، وتقليل الغياب، وتوسيع العلاجات عالية القيمة.'}
+                : 'نساعد عيادات الأسنان على جذب مرضى يثقون بالعيادة، وتقليل ضياع الاستفسارات التي تسأل عن السعر عبر واتساب، وخفض نسبة الغياب عن المواعيد، وتنمية الحالات العلاجية بنظام واضح.'}
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-1">
@@ -66,7 +66,7 @@ export const Hero: React.FC<HeroProps> = ({ lang }) => {
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#42291F] text-[#F8F3EC] text-sm font-semibold hover:bg-[#2E1B14] transition-colors shadow-sm"
               >
                 <span>
-                  {lang === 'en' ? 'Book a Free Clinic Marketing Audit' : 'احجز تدقيقاً مجانياً لعيادتك'}
+                  {lang === 'en' ? 'Book a Free Clinic Marketing Audit' : 'احجز تقييماً مجانياً لتسويق عيادتك'}
                 </span>
                 <ArrowIcon className="w-4 h-4" />
               </a>
@@ -107,33 +107,33 @@ export const Hero: React.FC<HeroProps> = ({ lang }) => {
 
               <div className="space-y-4">
                 <h2 className="font-display text-2xl font-bold text-[#42291F]">
-                  {lang === 'en' ? 'The 3-Pillar Clinic Growth System' : 'نظام نمو العيادة ثلاثي الركائز'}
+                  {lang === 'en' ? 'The 3-Pillar Clinic Growth System' : 'نظام نمو العيادة من 3 ركائز'}
                 </h2>
 
                 <div className="space-y-3">
                   {[
                     {
                       step: '01',
-                      title: { en: 'Attract High-Intent Patients', ar: 'استقطاب مرضى جادين' },
+                      title: { en: 'Attract High-Intent Patients', ar: 'جذب مرضى جاهزين للحجز الفعلي' },
                       desc: {
                         en: 'Google Maps, Search Ads & doctor-led Reels.',
-                        ar: 'خرائط جوجل، إعلانات البحث، وريلز الأطباء.',
+                        ar: 'خرائط جوجل، وإعلانات البحث، وفيديوهات قصيرة (Reels) يشرح فيها الطبيب بنفسه.',
                       },
                     },
                     {
                       step: '02',
-                      title: { en: 'Convert WhatsApp & Calls', ar: 'تحويل الواتساب والمكالمات' },
+                      title: { en: 'Convert WhatsApp & Calls', ar: 'تحويل رسائل واتساب والمكالمات إلى مواعيد' },
                       desc: {
                         en: 'Trust-first price scripts & 24h/2h reminders.',
-                        ar: 'سكربتات أسعار احترافية وتذكيرات آلية.',
+                        ar: 'ردود على الأسعار تبني الثقة أولاً مع رسائل تذكير قبل الموعد بـ 24 ساعة وساعتين.',
                       },
                     },
                     {
                       step: '03',
-                      title: { en: 'Retain & Reactivate', ar: 'الاحتفاظ بالمرضى واسترجاعهم' },
+                      title: { en: 'Retain & Reactivate', ar: 'الاحتفاظ بالمرضى وإعادة تنشيط الحالات السابقة' },
                       desc: {
                         en: '6-month hygiene recall & treatment follow-up.',
-                        ar: 'متابعة التنظيف الدوري وخطط العلاج.',
+                        ar: 'متابعة دورية كل 6 أشهر للتنظيف والفحص واستكمال خطط العلاج.',
                       },
                     },
                   ].map((pillar) => (

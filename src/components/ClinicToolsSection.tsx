@@ -146,7 +146,7 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
 
   const tabs: { id: ToolTab; icon: React.ComponentType<{ className?: string }>; label: { en: string; ar: string } }[] = [
     { id: 'estimator', icon: Calculator, label: { en: 'ROI & Booking Estimator', ar: 'حاسبة العائد والحجوزات' } },
-    { id: 'whatsapp', icon: MessageCircle, label: { en: 'WhatsApp Reply Generator', ar: 'مولد ردود واتساب' } },
+    { id: 'whatsapp', icon: MessageCircle, label: { en: 'WhatsApp Reply Generator', ar: 'مولّد ردود واتساب' } },
     { id: 'checklist', icon: ClipboardCheck, label: { en: '11-Point Clinic Check', ar: 'فحص العيادة (11 نقطة)' } },
     { id: 'persona', icon: UserCheck, label: { en: 'Patient Persona Builder', ar: 'بناء شخصية المريض' } },
   ];
@@ -156,10 +156,10 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-10">
           <span className="text-xs font-bold uppercase tracking-wider text-[#B88A60]">
-            {lang === 'en' ? 'Interactive Clinic Toolkit' : 'أدوات تفاعلية مجانية للعيادات'}
+            {lang === 'en' ? 'Interactive Clinic Toolkit' : 'مجموعة أدوات تفاعلية للعيادة'}
           </span>
           <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#42291F] mt-2">
-            {lang === 'en' ? 'Free Dental Growth Tools' : 'أدوات مجانية لنمو عيادتك'}
+            {lang === 'en' ? 'Free Dental Growth Tools' : 'أدوات مجانية لنمو عيادات الأسنان'}
           </h2>
           <p className="text-sm sm:text-base text-[#6B5347] mt-2">
             {lang === 'en'
@@ -203,9 +203,9 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
                   </div>
                   <input
                     type="range"
-                    min={500}
+                    min={25}
                     max={10000}
-                    step={100}
+                    step={5}
                     value={adBudget}
                     onChange={(e) => setAdBudget(Number(e.target.value))}
                     className="w-full cursor-pointer"
@@ -249,7 +249,7 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
                 {[
                   { label: { en: 'Est. Inquiries', ar: 'الاستفسارات المتوقعة' }, value: estimatedInquiries },
                   { label: { en: 'Booked Patients', ar: 'المواعيد المؤكدة' }, value: bookedAppointments },
-                  { label: { en: 'Cost / Booking', ar: 'تكلفة الموعد' }, value: `$${costPerBooking}` },
+                  { label: { en: 'Cost / Booking', ar: 'تكلفة الحجز الواحد' }, value: `$${costPerBooking}` },
                   { label: { en: 'Projected Return', ar: 'العائد المتوقع' }, value: `$${projectedRevenue.toLocaleString()}` },
                 ].map((stat, i) => (
                   <div key={i} className="bg-[#F8F3EC] border border-[#B88A60]/30 rounded-2xl p-4 text-center">

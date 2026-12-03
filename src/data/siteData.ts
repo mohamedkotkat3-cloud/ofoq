@@ -12,80 +12,80 @@ export const SERVICES: ServiceItem[] = [
     id: 'audit',
     icon: 'SearchCheck',
     title: {
-      en: 'Clinic Marketing Audit & Patient Journey Review',
-      ar: 'تدقيق تسويق العيادة ومراجعة رحلة المريض',
+      en: 'Clinic Marketing Audit & Patient Journey',
+      ar: 'تقييم تسويق العيادة ورحلة المريض',
     },
     description: {
-      en: 'A complete diagnostic of your website, Google Maps, ad accounts, and reception response speed to pinpoint exactly where patients drop off.',
-      ar: 'تشخيص شامل لموقعك وخرائط جوجل وحسابات الإعلانات وسرعة رد الاستقبال لتحديد نقاط تسرب المرضى بدقة.',
+      en: 'Full diagnostic of your website, Google Maps, ad accounts, and reception response speed.',
+      ar: 'فحص شامل لموقعك، وخرائط جوجل، وحسابات الإعلانات، وسرعة رد الاستقبال.',
     },
     deliverables: {
-      en: ['11-point funnel leak report', 'Competitor & local search benchmark', '90-day priority roadmap'],
-      ar: ['تقرير تسرب القمع من 11 نقطة', 'مقارنة المنافسين والبحث المحلي', 'خارطة طريق لأول 90 يوماً'],
+      en: ['11-point funnel leak report', 'Local competitor benchmark', '90-day priority roadmap'],
+      ar: ['تقرير من 11 نقطة يوضح أماكن تسرب المرضى', 'مقارنة عملية مع المنافسين في منطقتك', 'خطة أولويات واضحة لمدة 90 يوماً'],
     },
   },
   {
     id: 'whatsapp',
     icon: 'MessageSquareHeart',
     title: {
-      en: 'WhatsApp Booking, Price Scripts & No-Show System',
-      ar: 'نظام حجز واتساب وسكربتات الأسعار وتقليل الغياب',
+      en: 'WhatsApp Booking & No-Show System',
+      ar: 'نظام الحجز عبر واتساب وتقليل الغياب',
     },
     description: {
-      en: 'Turn "How much is it?" messages into confirmed chair-time with empathetic, trust-first scripts and automated 24h/2h appointment reminders.',
-      ar: 'حوّل رسائل "بكم السعر؟" إلى مواعيد مؤكدة عبر ردود احترافية تبني الثقة وتذكيرات آلية قبل الموعد.',
+      en: 'Turn "How much is it?" messages into confirmed chair-time with empathetic scripts & reminders.',
+      ar: 'حوّل رسائل "بكام؟" إلى مواعيد مؤكدة بردود تراعي المريض ورسائل تذكير.',
     },
     deliverables: {
-      en: ['Price-objection & reassurance scripts', 'Automated reminder & confirmation flow', 'No-show recovery follow-ups'],
-      ar: ['سكربتات الرد على استفسارات السعر', 'تدفق تأكيد وتذكير آلي', 'متابعة استرجاع المواعيد الفائتة'],
+      en: ['Price-objection & reassurance scripts', '24h & 2h reminder automation', 'No-show recovery follow-ups'],
+      ar: ['نماذج ردود لاعتراضات السعر وطمأنة المريض', 'تذكيرات تلقائية قبل الموعد بـ 24 ساعة وساعتين', 'رسائل متابعة لإعادة جدولة من تغيب عن موعده'],
     },
   },
   {
     id: 'gbp',
     icon: 'MapPin',
     title: {
-      en: 'Google Business Profile & Patient Reviews Engine',
-      ar: 'تحسين خرائط جوجل ومحرك تقييمات المرضى',
+      en: 'Google Business Profile & Reviews',
+      ar: 'ملف نشاطك التجاري على جوجل والتقييمات',
     },
     description: {
-      en: 'Rank in the top 3 local map pack for high-intent treatments like implants, veneers, and orthodontics with a steady stream of authentic reviews.',
-      ar: 'تصدّر نتائج البحث المحلية لعلاجات الزراعة والتقويم والتجميل مع نظام مستمر لجمع تقييمات المرضى الحقيقية.',
+      en: 'Rank in the top 3 local map pack for implants, veneers, and orthodontics.',
+      ar: 'الظهور ضمن أول 3 نتائج على خرائط جوجل للزراعة، والفينير، والتقويم، وخدمات الأسنان.',
     },
     deliverables: {
-      en: ['Category & service keyword optimization', 'Post-visit QR & WhatsApp review flow', 'Compliant review-reply templates'],
-      ar: ['تحسين الفئات والكلمات المفتاحية', 'نظام طلب التقييم بعد الزيارة', 'قوالب رد احترافية على التقييمات'],
+      en: ['Category & keyword optimization', 'Post-visit QR & WhatsApp review flow', 'Compliant review-reply templates'],
+      ar: ['ضبط الفئات والكلمات البحثية للعيادة', 'طلب تقييمات المرضى بعد الزيارة عبر QR أو واتساب', 'نماذج منظمة للرد على التقييمات بما يتوافق مع الضوابط'],
     },
   },
   {
     id: 'website',
     icon: 'Globe',
     title: {
-      en: 'High-Converting Dental Website & Booking Flow',
-      ar: 'موقع عيادة عالي التحويل وتجربة حجز سلسة',
+      en: 'High-Converting Clinic Website',
+      ar: 'موقع إلكتروني للعيادة عالي التحويل',
     },
     description: {
-      en: 'Calm, mobile-first clinic websites designed around patient trust, clear treatment pages, doctor credentials, and frictionless booking.',
-      ar: 'مواقع عيادات هادئة وسريعة على الجوال مصممة لبناء الثقة وعرض العلاجات بوضوح وتسهيل الحجز.',
+      en: 'Calm, mobile-first clinic websites designed around patient trust and frictionless booking.',
+      ar: 'مواقع مريحة وسهلة الاستخدام على الموبايل مبنية على ثقة المريض وحجز سلس دون تعقيد.',
     },
     deliverables: {
-      en: ['Treatment-specific landing pages', 'Mobile-first appointment request flow', 'Bilingual RTL/LTR readiness'],
-      ar: ['صفحات هبوط لكل علاج', 'نموذج طلب موعد سريع للجوال', 'دعم كامل للعربية والإنجليزية'],
+      en: ['Treatment-specific landing pages', 'Mobile-first appointment flow', 'Bilingual RTL/LTR readiness'],
+      ar: ['صفحات مخصصة لكل خدمة علاجية', 'تجربة حجز مريحة وسريعة من الهاتف', 'جاهزية كاملة للغة العربية (من اليمين لليسار) والإنجليزية'],
     },
   },
   {
     id: 'ads',
     icon: 'Target',
     title: {
-      en: 'Targeted Meta & Google Search Acquisition',
-      ar: 'حملات ميتا وبحث جوجل المستهدفة للمرضى',
+      en: 'Targeted Meta & Google Search Ads',
+      ar: 'إعلانات مستهدفة على ميتا وبحث جوجل',
     },
     description: {
-      en: 'Attract high-intent patients—not bargain hunters—using compliant dental ad creative, local geo-fencing, and search intent capture.',
-      ar: 'استقطاب مرضى جادين وليسوا باحثين عن أرخص سعر عبر إعلانات متوافقة مع السياسات الطبية واستهداف جغرافي دقيق.',
+      en: 'Attract high-intent patients—not bargain hunters—using compliant dental ad creative.',
+      ar: 'استقطب مرضى جادين في العلاج — وليس الباحثين عن أرخص سعر فقط — بإعلانات طبية ملتزمة.',
     },
     deliverables: {
-      en: ['Google Search high-intent campaigns', 'Instagram & Facebook lead/WhatsApp ads', 'Weekly cost-per-booking optimization'],
-      ar: ['حملات بحث جوجل عالية النية', 'إعلانات إنستغرام وفيسبوك للواتساب', 'تحسين أسبوعي لتكلفة الحجز'],
+      en: ['Google Search high-intent campaigns', 'Instagram & Facebook WhatsApp ads', 'Weekly cost-per-booking optimization'],
+      ar: ['حملات بحث جوجل للحالات ذات النية الواضحة للحجز', 'إعلانات إنستجرام وفيسبوك الموجهة لواتساب', 'تحسين أسبوعي لتكلفة الحجز الفعلي'],
     },
   },
   {
@@ -108,16 +108,16 @@ export const SERVICES: ServiceItem[] = [
     id: 'patient-flow',
     icon: 'Workflow',
     title: {
-      en: 'Patient Flow & Internal Clinic Conversion System',
-      ar: 'نظام تدفق المرضى والتحويل الداخلي بالعيادة',
+      en: 'Patient Flow & Internal Conversion',
+      ar: 'تدفق المرضى والتحويل داخل العيادة',
     },
     description: {
-      en: 'Bridge the gap between marketing and the dental chair: align reception, treatment coordinators, and recall cadences so first visits become lifelong patients.',
-      ar: 'ربط التسويق بكرسي العلاج عبر مواءمة الاستقبال ومنسقي العلاج ومتابعة الزيارات الدورية لتحويل الزائر الأول لمريض دائم.',
+      en: 'Align reception, treatment coordinators, and 6-month recall so first visits become lifelong patients.',
+      ar: 'تنسيق دور الاستقبال ومتابعة الحالات والتذكير كل 6 أشهر لتتحول الزيارة الأولى إلى علاقة مستمرة.',
     },
     deliverables: {
       en: ['Reception call & inquiry scoring', '6-month hygiene & recall automation', 'Treatment acceptance follow-up'],
-      ar: ['تقييم مكالمات واستفسارات الاستقبال', 'أتمتة متابعة التنظيف والمراجعة', 'متابعة خطط العلاج غير المكتملة'],
+      ar: ['تقييم جودة الرد على المكالمات والاستفسارات', 'متابعة دورية كل 6 أشهر للتنظيف والفحص', 'متابعة قبول خطط العلاج المقترحة'],
     },
   },
 ];
@@ -126,7 +126,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     id: 'cs-1',
     category: 'booking',
-    clinicName: { en: 'Noor Dental Studio', ar: 'استوديو نور لطب الأسنان' },
+    clinicName: { en: 'Noor Dental Studio', ar: 'عيادة نور للأسنان (Noor Dental Studio)' },
     location: { en: 'Dubai, UAE', ar: 'دبي، الإمارات' },
     metric: '+64%',
     metricLabel: { en: 'Booked Consultations in 90 Days', ar: 'زيادة في الاستشارات المحجوزة خلال 90 يوماً' },
@@ -136,17 +136,17 @@ export const CASE_STUDIES: CaseStudy[] = [
     },
     strategy: {
       en: 'Implemented value-first WhatsApp price-objection scripts, 24-hour reminders, and a dedicated implant consultation page.',
-      ar: 'تطبيق سكربتات واتساب توضح القيمة قبل السعر مع تذكيرات آلية وصفحة مخصصة لاستشارات الزراعة.',
+      ar: 'تطبيق ردود واتساب تراعي قيمة العلاج مع اعتراضات السعر وتذكيرات قبل الموعد بـ 24 ساعة وصفحة مخصصة لاستشارات الزراعة.',
     },
     outcome: {
-      en: 'Show-up rate rose from 58% to 86% and monthly implant bookings grew by 64% without increasing ad spend.',
-      ar: 'ارتفع معدل الحضور من 58% إلى 86% وزادت حجوزات الزراعة بنسبة 64% دون زيادة ميزانية الإعلانات.',
+      en: 'Implemented value-first WhatsApp price-objection scripts & 24h reminders. Show-up rate rose from 58% to 86% and implant bookings grew 64% in 90 days.',
+      ar: 'تم تطبيق ردود واضحة تراعي قيمة العلاج مع اعتراضات السعر وتذكيرات قبل الموعد بـ 24 ساعة؛ فارتفعت نسبة الحضور من 58% إلى 86% وزادت حجوزات زراعة الأسنان بنسبة 64% خلال 90 يوماً.',
     },
   },
   {
     id: 'cs-2',
     category: 'ads',
-    clinicName: { en: 'Al-Bayan Implant & Ortho', ar: 'مركز البيان للزراعة والتقويم' },
+    clinicName: { en: 'Al-Bayan Implant & Ortho', ar: 'مركز البيان لزراعة وتقويم الأسنان (Al-Bayan Implant & Ortho)' },
     location: { en: 'Riyadh, KSA', ar: 'الرياض، السعودية' },
     metric: '3.8x',
     metricLabel: { en: 'Return on Ad Spend (ROAS)', ar: 'عائد على الإنفاق الإعلاني' },
@@ -156,11 +156,11 @@ export const CASE_STUDIES: CaseStudy[] = [
     },
     strategy: {
       en: 'Rebuilt Google Search campaigns around high-intent treatment keywords and paired them with doctor-led educational Reels.',
-      ar: 'إعادة بناء حملات بحث جوجل حول الكلمات عالية النية وربطها بفيديوهات تعليمية للأطباء.',
+      ar: 'إعادة بناء حملات بحث جوجل حول الحالات الجاهزة للحجز وربطها بفيديوهات قصيرة يظهر فيها الطبيب.',
     },
     outcome: {
-      en: 'Cost per qualified patient dropped by 41% while average case value increased significantly.',
-      ar: 'انخفضت تكلفة المريض المؤهل بنسبة 41% مع ارتفاع ملحوظ في متوسط قيمة الحالة.',
+      en: 'Rebuilt Google Search campaigns around high-intent treatments paired with doctor-led Reels. Cost per qualified patient dropped by 41%.',
+      ar: 'أعدنا هيكلة حملات بحث جوجل حول الحالات الجاهزة للحجز مع فيديوهات قصيرة يظهر فيها الطبيب، فانخفضت تكلفة المريض المؤهل بنسبة 41%.',
     },
   },
   {
@@ -229,38 +229,38 @@ export const TESTIMONIALS: Testimonial[] = [
 export const PACKAGES: PackageTier[] = [
   {
     id: 'starter',
-    name: { en: 'Starter / Launch', ar: 'باقة الانطلاق' },
+    name: { en: 'Starter / Launch', ar: 'باقة البداية والانطلاق' },
     subtitle: {
-      en: 'For new or single-chair clinics building local trust & steady inquiries.',
-      ar: 'للعيادات الجديدة أو ذات الكرسي الواحد لبناء الثقة المحلية وتدفق الاستفسارات.',
+      en: 'For single-chair clinics building local trust & steady inquiries.',
+      ar: 'مناسبة للعيادات ذات الكرسي الواحد التي تبني ثقة محلية واستفسارات منتظمة.',
     },
     price: { en: '$1,200', ar: '$1,200' },
     period: { en: '/ month', ar: '/ شهرياً' },
     features: {
       en: [
-        'Google Business Profile & Reviews Engine',
-        'WhatsApp Price-Objection & Reminder Scripts',
-        '1 Core Paid Campaign (Meta or Google Search)',
+        'Google Business Profile & Reviews',
+        'WhatsApp Price & Reminder Scripts',
+        '1 Core Paid Campaign (Meta or Google)',
         'Monthly Patient Flow & KPI Report',
       ],
       ar: [
-        'تحسين خرائط جوجل ومحرك التقييمات',
-        'سكربتات واتساب للأسعار والتذكيرات',
-        'حملة إعلانية أساسية (ميتا أو بحث جوجل)',
+        'إعداد وتحسين ملف جوجل والتقييمات',
+        'ردود الأسعار وتذكيرات واتساب',
+        'حملة إعلانية أساسية واحدة (ميتا أو جوجل)',
         'تقرير شهري لتدفق المرضى والأداء',
       ],
     },
     note: {
-      en: 'Direct ad spend is paid separately to Meta/Google.',
-      ar: 'ميزانية الإعلانات تُدفع مباشرة للمنصات بشكل منفصل.',
+      en: 'Direct ad spend billed separately.',
+      ar: 'ميزانية الإعلانات المباشرة تُحسب بشكل منفصل.',
     },
   },
   {
     id: 'growth',
     name: { en: 'Growth & Conversion', ar: 'باقة النمو والتحويل' },
     subtitle: {
-      en: 'Our most popular system for multi-chair clinics scaling high-value treatments.',
-      ar: 'الباقة الأكثر طلباً للعيادات متعددة الكراسي لتوسيع العلاجات عالية القيمة.',
+      en: 'Most popular for multi-chair clinics scaling high-value treatments.',
+      ar: 'الأنسب للعيادات متعددة الكراسي التي تهدف لتنمية الحالات الأعلى قيمة.',
     },
     price: { en: '$2,400', ar: '$2,400' },
     period: { en: '/ month', ar: '/ شهرياً' },
@@ -268,51 +268,51 @@ export const PACKAGES: PackageTier[] = [
     badge: { en: 'Most Popular', ar: 'الأكثر اختياراً' },
     features: {
       en: [
-        'Everything in Starter + High-Converting Landing Pages',
-        'Dual-Channel Ads (Google Search + Meta Reels)',
-        'Full No-Show Reduction & Recall Automation',
-        'Doctor-Led Content Scripts (8 Reels/month)',
+        'High-Converting Landing Pages',
+        'Dual-Channel Ads (Google + Meta)',
+        'Full No-Show & Recall Automation',
+        '8 Doctor-Led Reel Scripts / month',
         'Bi-Weekly Reception & Conversion Coaching',
       ],
       ar: [
-        'كل ما في باقة الانطلاق + صفحات هبوط عالية التحويل',
-        'إعلانات مزدوجة (بحث جوجل + ريلز ميتا)',
-        'أتمتة كاملة لتقليل الغياب واسترجاع المرضى',
-        'سكربتات محتوى للأطباء (8 ريلز شهرياً)',
+        'صفحات هبوط مصممة لزيادة الحجز',
+        'حملات مزدوجة على جوجل وميتا',
+        'نظام متكامل لتقليل الغياب وإعادة المتابعة',
+        '8 أفكار/سكريبتات فيديوهات قصيرة (Reels) يقدّمها الطبيب شهرياً',
         'تدريب نصف شهري للاستقبال على التحويل',
       ],
     },
     note: {
-      en: 'Includes custom Patient Flow setup. Ad spend billed separately.',
-      ar: 'تشمل إعداد نظام تدفق المرضى. ميزانية الإعلانات منفصلة.',
+      en: 'Direct ad spend billed separately.',
+      ar: 'ميزانية الإعلانات المباشرة تُحسب بشكل منفصل.',
     },
   },
   {
     id: 'scale',
-    name: { en: 'Full Clinic Scale', ar: 'باقة التوسع الشامل' },
+    name: { en: 'Full Clinic Scale', ar: 'باقة التوسع الكامل للعيادة' },
     subtitle: {
-      en: 'For dental groups & flagship centers needing end-to-end growth & branding.',
-      ar: 'للمجموعات الطبية والمراكز الكبرى الباحثة عن نمو وهوية متكاملة.',
+      en: 'For dental groups & flagship centers needing end-to-end growth.',
+      ar: 'مناسبة للمجموعات والمراكز الطبية الكبرى التي تحتاج منظومة نمو شاملة.',
     },
     price: { en: 'Custom', ar: 'مخصص' },
     period: { en: 'tailored scope', ar: 'حسب حجم العيادة' },
     features: {
       en: [
-        'Full Bilingual Website & Multi-Branch Booking',
-        'Omnichannel Paid Acquisition & Dental Tourism Funnels',
+        'Full Bilingual Website & Multi-Branch',
+        'Omnichannel Ads & Dental Tourism',
         'Complete Brand Identity & Studio Content Direction',
-        'Dedicated Growth Strategist & Weekly Executive Reviews',
+        'Dedicated Growth Strategist',
       ],
       ar: [
-        'موقع ثنائي اللغة متكامل وحجز متعدد الفروع',
-        'استحواذ إعلاني شامل ومسارات السياحة العلاجية',
+        'موقع متكامل بلغتين ودعم تعدد الفروع',
+        'إعلانات متعددة القنوات واستقطاب الحالات والسياحة العلاجية',
         'هوية بصرية كاملة وإدارة إنتاج المحتوى',
-        'استراتيجي نمو مخصص ومراجعات أسبوعية',
+        'مخطط نمو مخصص لمتابعة الخطة',
       ],
     },
     note: {
-      en: 'Book a free clinic audit to receive a custom proposal.',
-      ar: 'احجز تدقيقاً مجانياً للعيادة للحصول على عرض مخصص.',
+      en: 'Book a free audit for a custom quote.',
+      ar: 'احجز تقييماً مجانياً للحصول على عرض مخصص.',
     },
   },
 ];
@@ -323,12 +323,12 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     tag: { en: 'Patient Flow', ar: 'تدفق المرضى' },
     readTime: { en: '5 min read', ar: '5 دقائق قراءة' },
     title: {
-      en: 'Why Dental Ads Fail Without a Reception & Objection System',
-      ar: 'لماذا تفشل إعلانات الأسنان بدون نظام استقبال ومعالجة الاعتراضات؟',
+      en: 'Why Dental Ads Fail Without a Reception System',
+      ar: 'لماذا تفشل إعلانات الأسنان بدون نظام استقبال ومتابعة؟',
     },
     summary: {
       en: 'Most clinics don’t have a traffic problem—they have a conversion leak between the first WhatsApp message and the dental chair.',
-      ar: 'معظم العيادات لا تعاني من نقص الزوار، بل من تسرب بين أول رسالة واتساب وكرسي العلاج.',
+      ar: 'أغلب العيادات لا تعاني من قلة الوصول، بل من تسرب المرضى بين أول رسالة على واتساب والجلوس على كرسي الكشف.',
     },
     keyTakeaways: {
       en: [
@@ -345,15 +345,15 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
   },
   {
     id: 'art-2',
-    tag: { en: 'Local SEO', ar: 'السيو المحلي' },
+    tag: { en: 'Local SEO', ar: 'الظهور المحلي على جوجل (Local SEO)' },
     readTime: { en: '4 min read', ar: '4 دقائق قراءة' },
     title: {
-      en: 'Google Maps Dominance: Turning Local Searches Into Daily Calls',
-      ar: 'السيطرة على خرائط جوجل: تحويل البحث المحلي إلى مكالمات يومية',
+      en: 'Google Maps Dominance for Dental Clinics',
+      ar: 'تصدّر خرائط جوجل لعيادات الأسنان',
     },
     summary: {
       en: 'How to structure your Google Business Profile, treatment categories, and review velocity to outrank larger chains.',
-      ar: 'كيف ترتب ملفك التجاري وفئات العلاجات وسرعة التقييمات لتتفوق على المراكز الكبرى.',
+      ar: 'كيف تضبط ملف العيادة على جوجل، وتخصصات الخدمات، ومعدل التقييمات لتتفوق في منطقتك.',
     },
     keyTakeaways: {
       en: [
@@ -370,15 +370,15 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
   },
   {
     id: 'art-3',
-    tag: { en: 'Recall & Retention', ar: 'استرجاع المرضى' },
+    tag: { en: 'Recall', ar: 'إعادة المتابعة' },
     readTime: { en: '6 min read', ar: '6 دقائق قراءة' },
     title: {
-      en: 'The Hidden Goldmine: Reactivating Past Patients for Hygiene & Checkups',
-      ar: 'الكنز المخفي: إعادة تنشيط المرضى السابقين للتنظيف والفحص الدوري',
+      en: 'Reactivating Past Patients for Hygiene & Checkups',
+      ar: 'إعادة تواصل المرضى السابقين للتنظيف والفحص الدوري',
     },
     summary: {
       en: 'Acquiring a new patient costs 5x more than reactivating an existing one who already trusts your doctors.',
-      ar: 'استقطاب مريض جديد يكلف 5 أضعاف إعادة تنشيط مريض حالي يثق بأطبائك بالفعل.',
+      ar: 'جذب مريض جديد يكلف أضعاف إعادة متابعة مريض سبق له العلاج ويثق في أطباء العيادة.',
     },
     keyTakeaways: {
       en: [
@@ -399,30 +399,30 @@ export const FAQS: FaqItem[] = [
   {
     id: 'faq-1',
     question: {
-      en: 'How much ad budget do we need to see consistent patient bookings?',
-      ar: 'ما هي الميزانية الإعلانية المطلوبة لرؤية حجوزات منتظمة؟',
+      en: 'How much ad budget do we need?',
+      ar: 'ما ميزانية الإعلانات المناسبة للبدء؟',
     },
     answer: {
-      en: 'Most single-location clinics start seeing steady, qualified inquiries with $1,000–$2,500/month in direct ad spend, depending on city competition and target treatments (e.g., implants vs. general dentistry).',
-      ar: 'تبدأ معظم العيادات برؤية استفسارات مؤهلة ومستقرة بميزانية إعلانية بين 1,000 و2,500 دولار شهرياً، حسب تنافسية المدينة ونوع العلاجات المستهدفة.',
+      en: 'Most single-location clinics start seeing steady, qualified inquiries with $1,000–$2,500/month in direct ad spend.',
+      ar: 'تبدأ كثير من العيادات باستقبال استفسارات مناسبة بميزانيات إعلانية تتدرج حسب حجم العيادة ومنطقتها (مع إمكانية البدء من ميزانيات صغيرة ومناسبة للعيادات الجديدة ابتداءً من 25 دولاراً في الأدوات والحاسبات).',
     },
   },
   {
     id: 'faq-2',
     question: {
-      en: 'How quickly will we see results after starting?',
-      ar: 'كم من الوقت نحتاج لرؤية النتائج بعد البدء؟',
+      en: 'How quickly will we see results?',
+      ar: 'متى تبدأ النتائج في الظهور؟',
     },
     answer: {
       en: 'WhatsApp scripts, no-show reminders, and Google Search ads typically generate measurable booking improvements within the first 2–4 weeks. Local SEO and organic content compound over 60–90 days.',
-      ar: 'سكربتات الواتساب وتذكيرات المواعيد وإعلانات البحث تحقق تحسناً ملموساً خلال 2 إلى 4 أسابيع، بينما يتضاعف أثر السيو المحلي والمحتوى خلال 60 إلى 90 يوماً.',
+      ar: 'ردود واتساب وتذكيرات المواعيد وإعلانات البحث تحقق تحسناً ملموساً خلال 2 إلى 4 أسابيع، بينما يتضاعف أثر الظهور المحلي والمحتوى خلال 60 إلى 90 يوماً.',
     },
   },
   {
     id: 'faq-3',
     question: {
-      en: 'Are your ads and content compliant with medical & healthcare regulations?',
-      ar: 'هل الإعلانات والمحتوى متوافقان مع الأنظمة واللوائح الطبية؟',
+      en: 'Are your ads medically compliant?',
+      ar: 'هل الإعلانات والمحتوى ملتزمان بالضوابط الطبية؟',
     },
     answer: {
       en: 'Yes. We strictly avoid misleading guarantees, sensationalist before/after claims, or aggressive discounting, focusing instead on patient education, doctor credentials, and ethical trust-building.',

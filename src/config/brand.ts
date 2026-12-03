@@ -5,20 +5,20 @@ export const BRAND_CONFIG = {
    */
   logoSrc: '/logo.jpg',
   name: {
-    en: 'Dentiva Growth',
-    ar: 'دنتيفا جروث',
+    en: 'OFOQ',
+    ar: 'أفق | OFOQ',
   },
   tagline: {
-    en: 'Dental Marketing & Clinic Growth Systems',
-    ar: 'أنظمة تسويق ونمو عيادات الأسنان',
+    en: 'Dental Marketing & Clinic Growth',
+    ar: 'تسويق عيادات الأسنان ونمو الحجوزات',
   },
   contact: {
-    email: 'hello@dentivagrowth.com',
-    phone: '+971 50 482 1930',
-    whatsapp: 'https://wa.me/971504821930',
+    email: 'hello@ofoq.clinic',
+    phone: '+20 10 0000 0000',
+    whatsapp: 'https://wa.me/201000000000',
     location: {
-      en: 'Dubai & Riyadh — Serving Clinics Worldwide',
-      ar: 'دبي والرياض — نخدم عيادات الأسنان في كل مكان',
+      en: 'Cairo, Egypt — Serving Clinics Across Egypt',
+      ar: 'القاهرة، مصر — نخدم عيادات الأسنان في جميع أنحاء مصر',
     },
   },
 } as const;

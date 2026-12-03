@@ -13,11 +13,11 @@ export const Navbar: React.FC<NavbarProps> = ({ lang, onToggleLang }) => {
 
   const navLinks = [
     { href: '#services', label: { en: 'Services', ar: 'الخدمات' } },
-    { href: '#tools', label: { en: 'Free Tools', ar: 'أدوات مجانية' } },
-    { href: '#cases', label: { en: 'Case Studies', ar: 'قصص النجاح' } },
+    { href: '#tools', label: { en: 'Free Tools', ar: 'الأدوات المجانية' } },
+    { href: '#cases', label: { en: 'Case Studies', ar: 'سابقة الأعمال' } },
     { href: '#packages', label: { en: 'Packages', ar: 'الباقات' } },
-    { href: '#journal', label: { en: 'Guides', ar: 'الأدلة' } },
-    { href: '#booking', label: { en: 'Book Audit', ar: 'احجز تدقيقاً' } },
+    { href: '#journal', label: { en: 'Guides', ar: 'الدليل التوعوي' } },
+    { href: '#booking', label: { en: 'Book Audit', ar: 'احجز تقييماً' } },
   ];
 
   return (
@@ -55,7 +55,7 @@ export const Navbar: React.FC<NavbarProps> = ({ lang, onToggleLang }) => {
               href="#booking"
               className="px-5 py-2.5 rounded-xl bg-[#42291F] text-[#F8F3EC] text-sm font-semibold hover:bg-[#2E1B14] transition-colors shadow-sm"
             >
-              {lang === 'en' ? 'Free Clinic Audit' : 'تدقيق مجاني للعيادة'}
+              {lang === 'en' ? 'Free Clinic Audit' : 'تقييم مجاني للعيادة'}
             </a>
           </div>
 
@@ -97,7 +97,7 @@ export const Navbar: React.FC<NavbarProps> = ({ lang, onToggleLang }) => {
             onClick={() => setMobileOpen(false)}
             className="block text-center mt-2 px-4 py-3 rounded-xl bg-[#42291F] text-[#F8F3EC] text-sm font-semibold"
           >
-            {lang === 'en' ? 'Book Free Clinic Audit' : 'احجز تدقيقاً مجانياً للعيادة'}
+            {lang === 'en' ? 'Book Free Clinic Audit' : 'احجز تقييماً مجانياً للعيادة'}
           </a>
         </div>
       )}

@@ -20,18 +20,18 @@ export const Footer: React.FC<FooterProps> = ({ lang }) => {
             <p className="text-xs sm:text-sm text-[#EDE1D1]/80 max-w-md leading-relaxed">
               {lang === 'en'
                 ? 'Helping dental clinics build patient trust, convert WhatsApp inquiries into booked appointments, and grow sustainably.'
-                : 'نساعد عيادات الأسنان على بناء ثقة المرضى وتحويل استفسارات واتساب إلى مواعيد مؤكدة ونمو مستدام.'}
+                : 'نساعد عيادات الأسنان على بناء ثقة المرضى، وتحويل استفسارات واتساب إلى مواعيد مؤكدة، والنمو بشكل مستدام.'}
             </p>
           </div>
 
           <div className="space-y-3">
             <h4 className="text-xs font-bold uppercase tracking-wider text-[#B88A60]">
-              {lang === 'en' ? 'Navigation' : 'روابط سريعة'}
+              {lang === 'en' ? 'Navigation' : 'أقسام الموقع'}
             </h4>
             <ul className="space-y-2 text-xs text-[#EDE1D1]/85">
               <li><a href="#services" className="hover:text-[#B88A60]">{lang === 'en' ? 'Services' : 'الخدمات'}</a></li>
-              <li><a href="#tools" className="hover:text-[#B88A60]">{lang === 'en' ? 'Free Clinic Tools' : 'أدوات العيادة'}</a></li>
-              <li><a href="#cases" className="hover:text-[#B88A60]">{lang === 'en' ? 'Case Studies' : 'قصص النجاح'}</a></li>
+              <li><a href="#tools" className="hover:text-[#B88A60]">{lang === 'en' ? 'Free Tools' : 'الأدوات المجانية'}</a></li>
+              <li><a href="#cases" className="hover:text-[#B88A60]">{lang === 'en' ? 'Case Studies' : 'سابقة الأعمال'}</a></li>
               <li><a href="#packages" className="hover:text-[#B88A60]">{lang === 'en' ? 'Packages' : 'الباقات'}</a></li>
             </ul>
           </div>
@@ -67,7 +67,7 @@ export const Footer: React.FC<FooterProps> = ({ lang }) => {
             onClick={() => setPolicyOpen(true)}
             className="hover:text-[#B88A60] underline underline-offset-4 cursor-pointer"
           >
-            {lang === 'en' ? 'Privacy & Medical Advertising Policy' : 'سياسة الخصوصية والإعلان الطبي'}
+            {lang === 'en' ? 'Privacy & Medical Advertising Compliant' : 'سياسة الخصوصية والالتزام بضوابط الإعلان الطبي'}
           </button>
         </div>
       </div>
@@ -77,7 +77,7 @@ export const Footer: React.FC<FooterProps> = ({ lang }) => {
           <div className="bg-[#F8F3EC] text-[#42291F] max-w-lg w-full rounded-2xl p-6 space-y-4 border border-[#B88A60]/40">
             <div className="flex items-center justify-between">
               <h3 className="font-display text-xl font-bold">
-                {lang === 'en' ? 'Privacy & Medical Advertising Policy' : 'سياسة الخصوصية والإعلان الطبي'}
+                {lang === 'en' ? 'Privacy & Medical Advertising Compliant' : 'سياسة الخصوصية والالتزام بضوابط الإعلان الطبي'}
               </h3>
               <button
                 type="button"

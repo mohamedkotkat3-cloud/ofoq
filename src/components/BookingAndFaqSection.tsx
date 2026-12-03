@@ -32,12 +32,12 @@ export const BookingAndFaqSection: React.FC<BookingAndFaqSectionProps> = ({ lang
           {/* Booking / Audit Form */}
           <div className="lg:col-span-7 bg-[#EDE1D1] border border-[#B88A60]/40 rounded-3xl p-7 sm:p-9">
             <span className="text-xs font-bold uppercase tracking-wider text-[#B88A60]">
-              {lang === 'en' ? 'Free 1-on-1 Consultation' : 'استشارة مجانية للعيادة'}
+              {lang === 'en' ? 'Free 1-on-1 Consultation' : 'استشارة مجانية مباشرة (1 إلى 1)'}
             </span>
             <h2 className="font-display text-3xl font-bold text-[#42291F] mt-1.5 mb-2">
               {lang === 'en'
                 ? 'Book Your Free Clinic Marketing Audit'
-                : 'احجز تدقيقاً مجانياً لتسويق عيادتك'}
+                : 'احجز تقييمك التسويقي المجاني للعيادة'}
             </h2>
             <p className="text-sm text-[#6B5347] mb-6">
               {lang === 'en'
@@ -72,7 +72,7 @@ export const BookingAndFaqSection: React.FC<BookingAndFaqSectionProps> = ({ lang
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs font-semibold text-[#42291F] mb-1.5">
-                      {lang === 'en' ? 'Your Name *' : 'الاسم الكامل *'}
+                      {lang === 'en' ? 'Your Name *' : 'اسمك *'}
                     </label>
                     <input
                       type="text"
@@ -92,7 +92,7 @@ export const BookingAndFaqSection: React.FC<BookingAndFaqSectionProps> = ({ lang
                       required
                       value={form.clinicName}
                       onChange={(e) => setForm({ ...form, clinicName: e.target.value })}
-                      placeholder={lang === 'en' ? 'Noor Dental Studio' : 'عيادة نور لطب الأسنان'}
+                      placeholder={lang === 'en' ? 'Noor Dental Studio' : 'عيادة نور للأسنان'}
                       className="w-full px-4 py-2.5 rounded-xl bg-[#F8F3EC] border border-[#B88A60]/35 text-sm text-[#42291F] focus:outline-none focus:border-[#42291F]"
                     />
                   </div>
@@ -107,20 +107,20 @@ export const BookingAndFaqSection: React.FC<BookingAndFaqSectionProps> = ({ lang
                       type="text"
                       value={form.city}
                       onChange={(e) => setForm({ ...form, city: e.target.value })}
-                      placeholder={lang === 'en' ? 'Dubai, Riyadh, Amman...' : 'دبي، الرياض، عمّان...'}
+                      placeholder={lang === 'en' ? 'Cairo, Alexandria, Giza...' : 'القاهرة، الإسكندرية، الجيزة، الدلتا...'}
                       className="w-full px-4 py-2.5 rounded-xl bg-[#F8F3EC] border border-[#B88A60]/35 text-sm text-[#42291F] focus:outline-none focus:border-[#42291F]"
                     />
                   </div>
                   <div>
                     <label className="block text-xs font-semibold text-[#42291F] mb-1.5">
-                      {lang === 'en' ? 'WhatsApp / Phone *' : 'رقم الواتساب / الهاتف *'}
+                      {lang === 'en' ? 'WhatsApp / Phone *' : 'رقم واتساب / الهاتف *'}
                     </label>
                     <input
                       type="tel"
                       required
                       value={form.whatsapp}
                       onChange={(e) => setForm({ ...form, whatsapp: e.target.value })}
-                      placeholder="+971 50 000 0000"
+                      placeholder={lang === 'en' ? '+971 50 000 0000' : '+20 10 0000 0000'}
                       className="w-full px-4 py-2.5 rounded-xl bg-[#F8F3EC] border border-[#B88A60]/35 text-sm text-[#42291F] focus:outline-none focus:border-[#42291F]"
                     />
                   </div>
@@ -170,7 +170,7 @@ export const BookingAndFaqSection: React.FC<BookingAndFaqSectionProps> = ({ lang
                 >
                   <Send className="w-4 h-4" />
                   <span>
-                    {lang === 'en' ? 'Request Free Clinic Audit' : 'أرسل طلب التدقيق المجاني'}
+                    {lang === 'en' ? 'Request Free Clinic Audit' : 'اطلب التقييم المجاني للعيادة'}
                   </span>
                 </button>
               </form>
@@ -183,7 +183,7 @@ export const BookingAndFaqSection: React.FC<BookingAndFaqSectionProps> = ({ lang
               {lang === 'en' ? 'Common Questions' : 'الأسئلة الشائعة'}
             </span>
             <h3 className="font-display text-3xl font-bold text-[#42291F]">
-              {lang === 'en' ? 'Frequently Asked Questions' : 'أسئلة أصحاب العيادات'}
+              {lang === 'en' ? 'Frequently Asked Questions' : 'إجابات لأكثر الأسئلة تكراراً'}
             </h3>
 
             <div className="space-y-3 pt-2">

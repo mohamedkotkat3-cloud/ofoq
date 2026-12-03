@@ -29,10 +29,10 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({ lang }) 
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div className="max-w-2xl">
             <span className="text-xs font-bold uppercase tracking-wider text-[#B88A60]">
-              {lang === 'en' ? 'Proven Clinic Outcomes' : 'نتائج مثبتة للعيادات'}
+              {lang === 'en' ? 'Proven Clinic Outcomes' : 'نتائج فعلية لعيادات الأسنان'}
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#42291F] mt-2">
-              {lang === 'en' ? 'Case Studies & Portfolio' : 'قصص النجاح ومعرض الأعمال'}
+              {lang === 'en' ? 'Case Studies & Portfolio' : 'سابقة الأعمال ونماذج العمل'}
             </h2>
           </div>
 
