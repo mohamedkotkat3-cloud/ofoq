@@ -20,8 +20,8 @@ export const SERVICES: ServiceItem[] = [
       ar: 'فحص شامل لموقعك، وخرائط جوجل، وحسابات الإعلانات، وسرعة رد الاستقبال.',
     },
     deliverables: {
-      en: ['11-point funnel leak report', 'Local competitor benchmark', '90-day priority roadmap'],
-      ar: ['تقرير من 11 نقطة يوضح أماكن تسرب المرضى', 'مقارنة عملية مع المنافسين في منطقتك', 'خطة أولويات واضحة لمدة 90 يوماً'],
+      en: ['Funnel Leak report', 'Local competitor benchmark', '90-day priority roadmap'],
+      ar: ['تقرير Funnel Leak يوضح أماكن تسرب المرضى', 'مقارنة عملية مع المنافسين في منطقتك', 'خطة أولويات واضحة لمدة 90 يوماً'],
     },
   },
   {
@@ -36,8 +36,8 @@ export const SERVICES: ServiceItem[] = [
       ar: 'حوّل رسائل "بكام؟" إلى مواعيد مؤكدة بردود تراعي المريض ورسائل تذكير.',
     },
     deliverables: {
-      en: ['Price-objection & reassurance scripts', '24h & 2h reminder automation', 'No-show recovery follow-ups'],
-      ar: ['نماذج ردود لاعتراضات السعر وطمأنة المريض', 'تذكيرات تلقائية قبل الموعد بـ 24 ساعة وساعتين', 'رسائل متابعة لإعادة جدولة من تغيب عن موعده'],
+      en: ['Price-objection & reassurance scripts', '24h reminder automation', 'No-show recovery follow-ups'],
+      ar: ['نماذج ردود لاعتراضات السعر وطمأنة المريض', 'تذكيرات تلقائية قبل الموعد بـ 24 ساعة', 'رسائل متابعة لإعادة جدولة من تغيب عن موعده'],
     },
   },
   {
@@ -334,12 +334,12 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       en: [
         'Reply within 5 minutes during clinic hours to 3x booking rates.',
         'Never send a bare price list—frame value, comfort, and specialist care first.',
-        'Use 24h + 2h WhatsApp confirmations to cut no-shows below 10%.',
+        'Use 24h WhatsApp confirmations to cut no-shows below 10%.',
       ],
       ar: [
         'الرد خلال 5 دقائق يضاعف فرص الحجز 3 مرات.',
         'لا ترسل قائمة أسعار مجردة؛ اشرح القيمة والرعاية التخصصية أولاً.',
-        'استخدم تذكيرات 24 ساعة و ساعتين لخفض الغياب لأقل من 10%.',
+        'استخدم تذكيرات 24 ساعة لخفض الغياب لأقل من 10%.',
       ],
     },
   },
@@ -403,8 +403,8 @@ export const FAQS: FaqItem[] = [
       ar: 'ما ميزانية الإعلانات المناسبة للبدء؟',
     },
     answer: {
-      en: 'Most single-location clinics start seeing steady, qualified inquiries with $1,000–$2,500/month in direct ad spend.',
-      ar: 'تبدأ كثير من العيادات باستقبال استفسارات مناسبة بميزانيات إعلانية تتدرج حسب حجم العيادة ومنطقتها (مع إمكانية البدء من ميزانيات صغيرة ومناسبة للعيادات الجديدة ابتداءً من 25 دولاراً في الأدوات والحاسبات).',
+      en: 'Most single-location clinics start seeing steady, qualified inquiries with $100–$300/month in direct ad spend.',
+      ar: 'تبدأ معظم العيادات برؤية استفسارات مؤهلة ومستقرة بميزانية إعلانية بين 100 و300 دولار شهرياً.',
     },
   },
   {
@@ -414,8 +414,8 @@ export const FAQS: FaqItem[] = [
       ar: 'متى تبدأ النتائج في الظهور؟',
     },
     answer: {
-      en: 'WhatsApp scripts, no-show reminders, and Google Search ads typically generate measurable booking improvements within the first 2–4 weeks. Local SEO and organic content compound over 60–90 days.',
-      ar: 'ردود واتساب وتذكيرات المواعيد وإعلانات البحث تحقق تحسناً ملموساً خلال 2 إلى 4 أسابيع، بينما يتضاعف أثر الظهور المحلي والمحتوى خلال 60 إلى 90 يوماً.',
+      en: 'WhatsApp scripts, no-show reminders, and Google Search ads typically generate measurable booking improvements within 4 weeks. Local SEO and organic content compound over 60–90 days.',
+      ar: 'ردود واتساب وتذكيرات المواعيد وإعلانات البحث تحقق تحسناً ملموساً خلال 4 أسابيع، بينما يتضاعف أثر الظهور المحلي والمحتوى خلال 60 إلى 90 يوماً.',
     },
   },
   {

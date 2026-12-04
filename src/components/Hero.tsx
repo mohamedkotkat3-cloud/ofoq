@@ -39,15 +39,6 @@ export const Hero: React.FC<HeroProps> = ({ lang }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 space-y-7">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EDE1D1] border border-[#B88A60]/40 text-xs font-semibold text-[#42291F]">
-              <span className="w-2 h-2 rounded-full bg-[#B88A60]" />
-              <span>
-                {lang === 'en'
-                  ? 'Dental Marketing & Patient Flow Architecture'
-                  : 'منظومة تسويق عيادات الأسنان وتدفق المرضى'}
-              </span>
-            </div>
-
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-[#42291F] leading-[1.12] tracking-tight">
               {lang === 'en'
                 ? 'Turn Patient Inquiries Into Calm, Predictable Chair-Time.'
@@ -124,8 +115,8 @@ export const Hero: React.FC<HeroProps> = ({ lang }) => {
                       step: '02',
                       title: { en: 'Convert WhatsApp & Calls', ar: 'تحويل رسائل واتساب والمكالمات إلى مواعيد' },
                       desc: {
-                        en: 'Trust-first price scripts & 24h/2h reminders.',
-                        ar: 'ردود على الأسعار تبني الثقة أولاً مع رسائل تذكير قبل الموعد بـ 24 ساعة وساعتين.',
+                        en: 'Trust-first price scripts & 24h reminders.',
+                        ar: 'ردود على الأسعار تبني الثقة أولاً مع رسائل تذكير قبل الموعد بـ 24 ساعة.',
                       },
                     },
                     {

@@ -53,7 +53,7 @@ const CHECKLIST_ITEMS = [
   { en: 'Reply to WhatsApp & Instagram DMs within 5 minutes', ar: 'الرد على رسائل واتساب وإنستغرام خلال 5 دقائق' },
   { en: 'Google Business Profile has 50+ recent reviews (4.7★+)', ar: 'ملف خرائط جوجل يحتوي على 50+ تقييم حديث (4.7★+)' },
   { en: 'Specific treatment pages (Implants, Ortho, Veneers)', ar: 'صفحات مخصصة لكل علاج (زراعة، تقويم، تجميل)' },
-  { en: '24h + 2h automated appointment reminders active', ar: 'تفعيل تذكيرات المواعيد قبل 24 ساعة وساعتين' },
+  { en: '24h automated appointment reminders active', ar: 'تفعيل تذكيرات المواعيد قبل 24 ساعة' },
   { en: 'Value-first price-objection scripts for reception', ar: 'سكربتات احترافية للاستقبال للرد على أسئلة الأسعار' },
   { en: 'Mobile website loads in under 3 seconds', ar: 'سرعة تحميل الموقع على الجوال أقل من 3 ثوانٍ' },
   { en: 'Clear doctor credentials & warm clinic photos', ar: 'عرض مؤهلات الأطباء وصور حقيقية دافئة للعيادة' },
