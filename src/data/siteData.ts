@@ -294,8 +294,8 @@ export const PACKAGES: PackageTier[] = [
       en: 'For dental groups & flagship centers needing end-to-end growth.',
       ar: 'مناسبة للمجموعات والمراكز الطبية الكبرى التي تحتاج منظومة نمو شاملة.',
     },
-    price: { en: 'Custom', ar: 'مخصص' },
-    period: { en: 'tailored scope', ar: 'حسب حجم العيادة' },
+    price: { en: '$499', ar: '$499' },
+    period: { en: '/ month (Limited Time)', ar: '/ شهرياً (لفترة محدودة)' },
     features: {
       en: [
         'Full Bilingual Website & Multi-Branch',
@@ -320,15 +320,15 @@ export const PACKAGES: PackageTier[] = [
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
     id: 'art-1',
-    tag: { en: 'Patient Flow', ar: 'تدفق المرضى' },
+    tag: { en: 'Patient Flow', ar: 'رحلة المريض' },
     readTime: { en: '5 min read', ar: '5 دقائق قراءة' },
     title: {
       en: 'Why Dental Ads Fail Without a Reception System',
-      ar: 'لماذا تفشل إعلانات الأسنان بدون نظام استقبال ومتابعة؟',
+      ar: 'لماذا لا تحقق إعلانات الأسنان نتائج بدون نظام استقبال قوي؟',
     },
     summary: {
       en: 'Most clinics don’t have a traffic problem—they have a conversion leak between the first WhatsApp message and the dental chair.',
-      ar: 'أغلب العيادات لا تعاني من قلة الوصول، بل من تسرب المرضى بين أول رسالة على واتساب والجلوس على كرسي الكشف.',
+      ar: 'أغلب العيادات لا تعاني من قلة الاستفسارات، بل من ضياع المرضى بين أول رسالة على واتساب والوصول الفعلي لكرسي الكشف.',
     },
     keyTakeaways: {
       en: [

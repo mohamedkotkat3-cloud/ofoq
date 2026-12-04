@@ -13,7 +13,7 @@ interface ClinicToolsSectionProps {
   lang: Language;
 }
 
-type ToolTab = 'estimator' | 'whatsapp' | 'checklist' | 'persona';
+type ToolTab = 'estimator' | 'whatsapp' | 'checklist';
 
 const WHATSAPP_SCRIPTS: Record<
   string,
@@ -148,7 +148,6 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
     { id: 'estimator', icon: Calculator, label: { en: 'ROI & Booking Estimator', ar: 'حاسبة العائد والحجوزات' } },
     { id: 'whatsapp', icon: MessageCircle, label: { en: 'WhatsApp Reply Generator', ar: 'مولّد ردود واتساب' } },
     { id: 'checklist', icon: ClipboardCheck, label: { en: '11-Point Clinic Check', ar: 'فحص العيادة (11 نقطة)' } },
-    { id: 'persona', icon: UserCheck, label: { en: 'Patient Persona Builder', ar: 'بناء شخصية المريض' } },
   ];
 
   return (
@@ -322,7 +321,7 @@ export const ClinicToolsSection: React.FC<ClinicToolsSectionProps> = ({ lang }) 
                       : 'أساس قوي! ركّز الآن على توسيع إعلانات البحث واسترجاع المرضى.'
                     : lang === 'en'
                     ? 'You have key conversion leaks—fixing unchecked items can lift bookings by 30–50%.'
-                    : 'لديك نقاط تسرب واضحة — معالجة العناصر غير المحددة قد ترفع حجوزاتك 30-50%.'}
+                    : 'توجد فرص مهمة مهدرة في رحلة الحجز — معالجة النقاط غير المحددة قد ترفع حجوزاتك بنسبة 30 إلى 50%.'}
                 </p>
               </div>
 

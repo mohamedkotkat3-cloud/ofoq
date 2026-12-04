@@ -643,6 +643,12 @@
     </div>
   </header>
 
+  <!-- Floating Language & Theme Bar -->
+  <div id="floatingControls" style="position:fixed; bottom:20px; right:20px; z-index:60; display:flex; gap:8px; background:var(--header-bg); backdrop-filter:blur(10px); padding:6px 10px; border-radius:999px; border:1px solid var(--border); box-shadow:0 8px 24px rgba(0,0,0,0.12);">
+    <button type="button" class="btn btn-secondary" id="themeToggleFloat" aria-label="Toggle Dark Mode" style="padding:6px 10px; border-radius:999px;">🌙</button>
+    <button type="button" class="btn btn-secondary" id="langToggleFloat" style="padding:6px 12px; border-radius:999px;">العربية</button>
+  </div>
+
   <!-- Hero -->
   <section id="top" class="hero">
     <div class="container hero-grid">
@@ -765,7 +771,6 @@
         <button type="button" class="tab-btn active" data-tab="estimator" data-i18n="tab1">ROI & Booking Estimator</button>
         <button type="button" class="tab-btn" data-tab="whatsapp" data-i18n="tab2">WhatsApp Reply Generator</button>
         <button type="button" class="tab-btn" data-tab="checklist" data-i18n="tab3">11-Point Clinic Check</button>
-        <button type="button" class="tab-btn" data-tab="persona" data-i18n="tab4">Patient Persona Builder</button>
       </div>
 
       <div class="tool-panel">
@@ -939,7 +944,7 @@
         <div class="card">
           <h3 data-i18n="pk3Name">Full Clinic Scale</h3>
           <p data-i18n="pk3Sub">For dental groups & flagship centers needing end-to-end growth.</p>
-          <div class="pkg-price" data-i18n="pk3Price">Custom</div>
+          <div class="pkg-price" data-i18n="pk3Price">$499 <span style="font-size:13px; font-weight:400;">/mo (Limited Time)</span></div>
           <ul>
             <li data-i18n="pk3F1">Full Bilingual Website & Multi-Branch</li>
             <li data-i18n="pk3F2">Omnichannel Ads & Dental Tourism</li>
@@ -1310,7 +1315,7 @@
         perP2: "مريض متخوف من الألم",
         caseEyebrow: "نتائج مثبتة للعيادات",
         caseTitle: "قصص النجاح ومعرض الأعمال",
-        c1Name: "استوديو نور لطب الأسنان",
+        c1Name: "عيادة نور للأسنان (Noor Dental Studio)",
         c1Loc: "دبي، الإمارات",
         c1Desc: "تطبيق سكربتات واتساب توضح القيمة مع تذكيرات آلية. ارتفع الحضور من 58% إلى 86% وزادت حجوزات الزراعة 64% خلال 90 يوماً.",
         c2Name: "مركز البيان للزراعة والتقويم",
@@ -1331,7 +1336,7 @@
         pk2F4: "8 سكربتات ريلز للأطباء شهرياً",
         pk3Name: "باقة التوسع الشامل",
         pk3Sub: "للمجموعات الطبية والمراكز الكبرى الباحثة عن نمو متكامل.",
-        pk3Price: "مخصص",
+        pk3Price: "$499 / شهرياً (لفترة محدودة)",
         pk3F1: "موقع ثنائي اللغة وحجز متعدد الفروع",
         pk3F2: "استحواذ إعلاني شامل وسياحة علاجية",
         pk3F3: "استراتيجي نمو مخصص",
@@ -1340,9 +1345,9 @@
         pkNote3: "احجز تدقيقاً مجانياً للحصول على عرض مخصص.",
         jrnEyebrow: "دليل نمو العيادات",
         jrnTitle: "الأدلة التعليمية وتدفق المرضى",
-        j1Tag: "تدفق المرضى",
-        j1Title: "لماذا تفشل إعلانات الأسنان بدون نظام استقبال؟",
-        j1Desc: "معظم العيادات لا تعاني من نقص الزوار، بل من تسرب بين أول رسالة واتساب وكرسي العلاج.",
+        j1Tag: "رحلة المريض",
+        j1Title: "لماذا لا تحقق إعلانات الأسنان نتائج بدون نظام استقبال قوي؟",
+        j1Desc: "أغلب العيادات لا تعاني من قلة الاستفسارات، بل من ضياع المرضى بين أول رسالة على واتساب والوصول الفعلي لكرسي الكشف.",
         j2Tag: "السيو المحلي",
         j2Title: "السيطرة على خرائط جوجل لعيادات الأسنان",
         j2Desc: "كيف ترتب ملفك التجاري وفئات العلاجات وسرعة التقييمات لتتفوق على المراكز الكبرى.",
@@ -1588,8 +1593,22 @@
 
     document.getElementById("themeToggle").addEventListener("click", () => {
       const isDark = document.documentElement.classList.toggle("dark");
-      document.getElementById("themeToggle").textContent = isDark ? "☀️" : "🌙";
+      const icon = isDark ? "☀️" : "🌙";
+      document.getElementById("themeToggle").textContent = icon;
+      const floatTheme = document.getElementById("themeToggleFloat");
+      if (floatTheme) floatTheme.textContent = icon;
     });
+    const floatThemeBtn = document.getElementById("themeToggleFloat");
+    if (floatThemeBtn) {
+      floatThemeBtn.addEventListener("click", () => document.getElementById("themeToggle").click());
+    }
+    const floatLangBtn = document.getElementById("langToggleFloat");
+    if (floatLangBtn) {
+      floatLangBtn.addEventListener("click", () => {
+        document.getElementById("langToggle").click();
+        floatLangBtn.textContent = document.getElementById("langToggle").textContent;
+      });
+    }
 
     // Living Ambient Canvas Particles + Constellation Lines
     (function () {
