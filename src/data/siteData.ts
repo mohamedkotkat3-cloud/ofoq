@@ -20,8 +20,8 @@ export const SERVICES: ServiceItem[] = [
       ar: 'فحص شامل لموقعك، وخرائط جوجل، وحسابات الإعلانات، وسرعة رد الاستقبال.',
     },
     deliverables: {
-      en: ['Funnel Leak report', 'Local competitor benchmark', '90-day priority roadmap'],
-      ar: ['تقرير Funnel Leak يوضح أماكن تسرب المرضى', 'مقارنة عملية مع المنافسين في منطقتك', 'خطة أولويات واضحة لمدة 90 يوماً'],
+      en: ['point funnel leak report', 'Local competitor benchmark', '90-day priority roadmap'],
+      ar: ['تقرير funnel leak report', 'مقارنة عملية مع المنافسين في منطقتك', 'خطة أولويات واضحة لمدة 90 يوماً'],
     },
   },
   {
