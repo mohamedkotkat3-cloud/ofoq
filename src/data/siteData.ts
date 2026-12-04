@@ -127,7 +127,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     id: 'cs-1',
     category: 'booking',
     clinicName: { en: 'Noor Dental Studio', ar: 'عيادة نور للأسنان (Noor Dental Studio)' },
-    location: { en: 'Dubai, UAE', ar: 'دبي، الإمارات' },
+    location: { en: 'Cairo, Egypt', ar: 'القاهرة، مصر' },
     metric: '+64%',
     metricLabel: { en: 'Booked Consultations in 90 Days', ar: 'زيادة في الاستشارات المحجوزة خلال 90 يوماً' },
     challenge: {
@@ -147,7 +147,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     id: 'cs-2',
     category: 'ads',
     clinicName: { en: 'Al-Bayan Implant & Ortho', ar: 'مركز البيان لزراعة وتقويم الأسنان (Al-Bayan Implant & Ortho)' },
-    location: { en: 'Riyadh, KSA', ar: 'الرياض، السعودية' },
+    location: { en: 'Alexandria, Egypt', ar: 'الإسكندرية، مصر' },
     metric: '3.8x',
     metricLabel: { en: 'Return on Ad Spend (ROAS)', ar: 'عائد على الإنفاق الإعلاني' },
     challenge: {
