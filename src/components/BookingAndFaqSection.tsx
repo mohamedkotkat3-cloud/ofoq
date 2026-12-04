@@ -22,6 +22,11 @@ export const BookingAndFaqSection: React.FC<BookingAndFaqSectionProps> = ({ lang
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!form.name.trim() || !form.clinicName.trim() || !form.whatsapp.trim()) return;
+    const msg =
+      lang === 'ar'
+        ? `مرحباً، أرغب في طلب الخدمة التسويقية للعيادة:\n• الاسم: ${form.name}\n• اسم العيادة: ${form.clinicName}\n• المدينة / المنطقة: ${form.city || 'غير محدد'}\n• رقم الواتساب / الهاتف: ${form.whatsapp}\n• البريد الإلكتروني: ${form.email || 'غير محدد'}\n• الهدف / الخدمة المطلوبة: ${form.goal}`
+        : `Hello, I would like to request the marketing service for my clinic:\n• Name: ${form.name}\n• Clinic: ${form.clinicName}\n• City / Region: ${form.city || 'N/A'}\n• WhatsApp / Phone: ${form.whatsapp}\n• Email: ${form.email || 'N/A'}\n• Goal / Service: ${form.goal}`;
+    window.open(`https://wa.me/201012620632?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
     setSubmitted(true);
   };
 
@@ -170,7 +175,7 @@ export const BookingAndFaqSection: React.FC<BookingAndFaqSectionProps> = ({ lang
                 >
                   <Send className="w-4 h-4" />
                   <span>
-                    {lang === 'en' ? 'Request Free Clinic Audit' : 'اطلب التقييم المجاني للعيادة'}
+                    {lang === 'en' ? 'Request Marketing Service' : 'طلب الخدمة التسويقية'}
                   </span>
                 </button>
               </form>

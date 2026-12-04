@@ -48,7 +48,7 @@ export const Hero: React.FC<HeroProps> = ({ lang }) => {
             <p className="text-base sm:text-lg text-[#6B5347] max-w-2xl leading-relaxed">
               {lang === 'en'
                 ? 'We help dental clinics attract high-trust patients, eliminate WhatsApp price-question drop-offs, reduce no-shows, and scale high-value treatments systematically.'
-                : 'نساعد عيادات الأسنان على جذب مرضى يثقون بالعيادة، وتقليل ضياع الاستفسارات التي تسأل عن السعر عبر واتساب، وخفض نسبة الغياب عن المواعيد، وتنمية الحالات العلاجية بنظام واضح.'}
+                : 'نساعد عيادات الأسنان على جذب مرضى يثقون بالعيادة، وتحويل استفسارات الأسعار عبر واتساب إلى حجوزات فعلية بدلاً من ضياعها، وضمان التزام المرضى بمواعيدهم، وتنمية الحالات العلاجية عالية القيمة بنظام واضح.'}
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-1">

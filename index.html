@@ -1207,7 +1207,7 @@
         fClinic: "Clinic Name *",
         fCity: "City / Region",
         fPhone: "WhatsApp / Phone *",
-        fSubmit: "Request Free Clinic Audit",
+        fSubmit: "Request Marketing Service",
         fDoneTitle: "Audit Request Received!",
         faqEyebrow: "Common Questions",
         faqTitle: "Frequently Asked Questions",
@@ -1235,7 +1235,7 @@
         navCta: "تواصل معنا / احجز الآن",
         heroPill: "هندسة تسويق عيادات الأسنان وتدفق المرضى",
         heroTitle: "حوّل استفسارات المرضى إلى مواعيد مؤكدة ونمو مستقر لعيادتك.",
-        heroDesc: "نساعد عيادات الأسنان على استقطاب مرضى يثقون بكم، ومعالجة تسرب استفسارات الأسعار على واتساب، وتقليل الغياب، وتوسيع العلاجات عالية القيمة.",
+        heroDesc: "نساعد عيادات الأسنان على جذب مرضى يثقون بالعيادة، وتحويل استفسارات الأسعار عبر واتساب إلى حجوزات فعلية بدلاً من ضياعها، وضمان التزام المرضى بمواعيدهم، وتنمية الحالات العلاجية عالية القيمة بنظام واضح.",
         heroCta1: "احجز تدقيقاً مجانياً لعيادتك ←",
         heroCta2: "جرّب أدوات العيادة المجانية",
         badge1: "✓ متوافق تماماً مع أخلاقيات المهنة",
@@ -1355,7 +1355,7 @@
         fClinic: "اسم العيادة *",
         fCity: "المدينة / المنطقة",
         fPhone: "رقم الواتساب / الهاتف *",
-        fSubmit: "أرسل طلب التدقيق المجاني",
+        fSubmit: "طلب الخدمة التسويقية",
         fDoneTitle: "تم استلام طلب التدقيق بنجاح!",
         faqEyebrow: "الأسئلة الشائعة",
         faqTitle: "أسئلة أصحاب العيادات",
@@ -1567,7 +1567,13 @@
       e.preventDefault();
       const name = document.getElementById("inpName").value.trim();
       const clinic = document.getElementById("inpClinic").value.trim();
+      const city = document.getElementById("inpCity") ? document.getElementById("inpCity").value.trim() : "";
       const phone = document.getElementById("inpPhone").value.trim();
+      const waText =
+        lang === "ar"
+          ? `مرحباً، أرغب في طلب الخدمة التسويقية للعيادة:\n• الاسم: ${name}\n• اسم العيادة: ${clinic}\n• المدينة / المنطقة: ${city || "غير محدد"}\n• رقم الواتساب / الهاتف: ${phone}`
+          : `Hello, I would like to request the marketing service for my clinic:\n• Name: ${name}\n• Clinic: ${clinic}\n• City / Region: ${city || "N/A"}\n• WhatsApp / Phone: ${phone}`;
+      window.open(`https://wa.me/201012620632?text=${encodeURIComponent(waText)}`, "_blank", "noopener,noreferrer");
       document.getElementById("auditForm").style.display = "none";
       document.getElementById("auditSuccess").style.display = "block";
       document.getElementById("auditSuccessMsg").textContent =
