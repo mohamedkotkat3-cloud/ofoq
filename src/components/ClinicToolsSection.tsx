@@ -3,7 +3,6 @@ import {
   Calculator,
   MessageCircle,
   ClipboardCheck,
-  UserCheck,
   Copy,
   Check,
 } from 'lucide-react';
@@ -13,7 +12,7 @@ interface ClinicToolsSectionProps {
   lang: Language;
 }
 
-type ToolTab = 'estimator' | 'whatsapp' | 'checklist';
+type ToolTab = 'estimator' | 'whatsapp' | 'checklist' | 'persona';
 
 const WHATSAPP_SCRIPTS: Record<
   string,

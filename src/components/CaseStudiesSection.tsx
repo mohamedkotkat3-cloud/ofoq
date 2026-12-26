@@ -109,6 +109,9 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({ lang }) 
               key={t.id}
               className="bg-[#42291F] text-[#F8F3EC] rounded-2xl p-6 sm:p-7 relative"
             >
+              <span className="absolute top-5 end-5 text-[10px] font-semibold uppercase tracking-wider px-2 py-1 rounded-md border border-[#B88A60]/60 text-[#B88A60]">
+                {lang === 'en' ? 'Demo testimonial' : 'شهادة ديمو'}
+              </span>
               <Quote className="w-6 h-6 text-[#B88A60] mb-3 opacity-80" />
               <p className="text-sm sm:text-base text-[#EDE1D1] leading-relaxed mb-4">
                 “{t.quote[lang]}”
