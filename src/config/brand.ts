@@ -13,9 +13,8 @@ export const BRAND_CONFIG = {
     ar: 'تسويق عيادات الأسنان ونمو الحجوزات',
   },
   contact: {
-    email: 'hello@ofoq.clinic',
-    phone: '+20 10 0000 0000',
-    whatsapp: 'https://wa.me/201000000000',
+    email: 'mohamedkotkat3@gmail.com',
+    whatsapp: 'https://wa.me/201012620632',
     location: {
       en: 'Cairo, Egypt — Serving Clinics Across Egypt',
       ar: 'القاهرة، مصر — نخدم عيادات الأسنان في جميع أنحاء مصر',
