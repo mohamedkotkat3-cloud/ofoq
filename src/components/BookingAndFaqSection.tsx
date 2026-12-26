@@ -125,7 +125,7 @@ export const BookingAndFaqSection: React.FC<BookingAndFaqSectionProps> = ({ lang
                       required
                       value={form.whatsapp}
                       onChange={(e) => setForm({ ...form, whatsapp: e.target.value })}
-                      placeholder={lang === 'en' ? '+971 50 000 0000' : '+20 10 0000 0000'}
+                      placeholder="01XXXXXXXXX"
                       className="w-full px-4 py-2.5 rounded-xl bg-[#F8F3EC] border border-[#B88A60]/35 text-sm text-[#42291F] focus:outline-none focus:border-[#42291F]"
                     />
                   </div>

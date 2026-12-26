@@ -29,11 +29,16 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({ lang }) 
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div className="max-w-2xl">
             <span className="text-xs font-bold uppercase tracking-wider text-[#B88A60]">
-              {lang === 'en' ? 'Proven Clinic Outcomes' : 'نتائج فعلية لعيادات الأسنان'}
+              {lang === 'en' ? 'Demo: Illustrative Numbers' : 'ديمو: أرقام توضيحية'}
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#42291F] mt-2">
-              {lang === 'en' ? 'Case Studies & Portfolio' : 'سابقة الأعمال ونماذج العمل'}
+              {lang === 'en' ? 'Demo Case Studies & Portfolio' : 'قصص نجاح (ديمو) ومعرض الأعمال'}
             </h2>
+            <p className="text-sm text-[#6B5347] mt-3 leading-relaxed">
+              {lang === 'en'
+                ? 'The clinics and numbers below are demo examples that show how the system works. They are not real client results.'
+                : 'العيادات والأرقام اللي تحت دي أمثلة ديمو بتوضح النظام بيشتغل إزاي، مش نتايج عملاء حقيقيين.'}
+            </p>
           </div>
 
           <div className="flex flex-wrap gap-2">
@@ -68,6 +73,9 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({ lang }) 
                 <div className="text-end">
                   <div className="font-display text-3xl font-bold text-[#B88A60]">{cs.metric}</div>
                   <div className="text-[11px] font-medium text-[#6B5347]">{cs.metricLabel[lang]}</div>
+                  <div className="text-[10px] uppercase tracking-wider text-[#6B5347]/80 mt-1">
+                    {lang === 'en' ? 'Demo figure' : 'رقم ديمو'}
+                  </div>
                 </div>
               </div>
 

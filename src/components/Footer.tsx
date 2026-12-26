@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, X } from 'lucide-react';
+import { Mail, MapPin, X } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 import { BRAND_CONFIG } from '../config/brand';
 import type { Language } from '../types/content';
@@ -44,10 +44,6 @@ export const Footer: React.FC<FooterProps> = ({ lang }) => {
               <li className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-[#B88A60]" />
                 <span>{BRAND_CONFIG.contact.email}</span>
-              </li>
-              <li className="flex items-center gap-2">
-                <Phone className="w-3.5 h-3.5 text-[#B88A60]" />
-                <span dir="ltr">{BRAND_CONFIG.contact.phone}</span>
               </li>
               <li className="flex items-center gap-2">
                 <MapPin className="w-3.5 h-3.5 text-[#B88A60]" />
